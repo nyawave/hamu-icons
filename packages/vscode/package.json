@@ -1,0 +1,23 @@
+{
+  "name": "hamu-icons",
+  "displayName": "Hamu Icons",
+  "description": "178 little pictures for your file tree, for dark and light themes",
+  "version": "0.1.0",
+  "publisher": "nyawave",
+  "license": "MIT",
+  "icon": "icon.png",
+  "galleryBanner": { "color": "#151517", "theme": "dark" },
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/nyawave/hamu-icons.git",
+    "directory": "packages/vscode"
+  },
+  "engines": { "vscode": "^1.65.0" },
+  "categories": ["Themes"],
+  "keywords": ["icon-theme", "icons", "file icons"],
+  "contributes": {
+    "iconThemes": [
+      { "id": "hamu-icons", "label": "Hamu Icons", "path": "./theme.json" }
+    ]
+  }
+}

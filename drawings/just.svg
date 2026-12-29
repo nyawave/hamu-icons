@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 16 16" stroke-linecap="round" stroke-linejoin="round">
+  <circle cx="8" cy="8" r="6.5" fill="#cad3f5" stroke="#cad3f5"/>
+  <circle class="cut" cx="8" cy="5" r="1.5" fill="#fff"/>
+  <circle class="cut" cx="8" cy="11" r="1.5" fill="#fff"/>
+</svg>

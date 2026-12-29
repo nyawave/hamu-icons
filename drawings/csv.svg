@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 16 16" stroke-linecap="round" stroke-linejoin="round">
+  <path d="M1.5 3.5c0-.54.48-1 1.08-1H6.5l1.54 1h5.38c.6 0 1.08.44 1.08.98l-.09 9.04c0 .54-.48.98-1.08.98H2.58c-.6 0-1.08-.44-1.08-.98z" fill="#a6da95" stroke="#a6da95"/>
+  <rect class="cut" x="3.3" y="6.7" width="2.5" height="1.9" rx="0.3" fill="#fff"/>
+  <rect class="cut" x="3.3" y="9.7" width="2.5" height="1.9" rx="0.3" fill="#fff"/>
+  <rect class="cut" x="6.75" y="6.7" width="2.5" height="1.9" rx="0.3" fill="#fff"/>
+  <rect class="cut" x="6.75" y="9.7" width="2.5" height="1.9" rx="0.3" fill="#fff"/>
+  <rect class="cut" x="10.2" y="6.7" width="2.5" height="1.9" rx="0.3" fill="#fff"/>
+  <rect class="cut" x="10.2" y="9.7" width="2.5" height="1.9" rx="0.3" fill="#fff"/>
+</svg>

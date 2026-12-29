@@ -1,0 +1,3521 @@
+{
+  "$schema": "https://zed.dev/schema/icon_themes/v0.3.0.json",
+  "name": "Hamu Icons",
+  "author": "nyawave",
+  "themes": [
+    {
+      "name": "Hamu Icons Dark",
+      "appearance": "dark",
+      "directory_icons": {
+        "collapsed": "./icons/dark/folder.svg",
+        "expanded": "./icons/dark/folder-open.svg"
+      },
+      "file_stems": {
+        ".babelrc": "babel",
+        ".babelrc.cjs": "babel",
+        ".babelrc.js": "babel",
+        ".babelrc.json": "babel",
+        ".babelrc.mjs": "babel",
+        ".bash_aliases": "bash",
+        ".bash_profile": "bash",
+        ".bashrc": "bash",
+        ".clippy.toml": "rust",
+        ".cursorignore": "cursor",
+        ".cursorrules": "cursor",
+        ".dockerignore": "docker",
+        ".editorconfig": "config",
+        ".env": "env",
+        ".env.defaults": "env",
+        ".env.dev": "env",
+        ".env.development": "env",
+        ".env.development.local": "env",
+        ".env.example": "env",
+        ".env.local": "env",
+        ".env.prod": "env",
+        ".env.production": "env",
+        ".env.production.local": "env",
+        ".env.sample": "env",
+        ".env.stage": "env",
+        ".env.staging": "env",
+        ".env.template": "env",
+        ".env.test": "env",
+        ".env.test.local": "env",
+        ".env.testing": "env",
+        ".eslintignore": "eslint",
+        ".eslintrc": "eslint",
+        ".eslintrc.cjs": "eslint",
+        ".eslintrc.cts": "eslint",
+        ".eslintrc.js": "eslint",
+        ".eslintrc.json": "eslint",
+        ".eslintrc.json5": "eslint",
+        ".eslintrc.jsonc": "eslint",
+        ".eslintrc.mjs": "eslint",
+        ".eslintrc.mts": "eslint",
+        ".eslintrc.toml": "eslint",
+        ".eslintrc.ts": "eslint",
+        ".eslintrc.yaml": "eslint",
+        ".eslintrc.yml": "eslint",
+        ".firebaserc": "firebase",
+        ".git": "git",
+        ".git-blame-ignore-revs": "git",
+        ".gitattributes": "git",
+        ".gitconfig": "git",
+        ".gitignore": "git",
+        ".gitkeep": "git",
+        ".gitlab-ci.yaml": "gitlab",
+        ".gitlab-ci.yml": "gitlab",
+        ".gitmodules": "git",
+        ".helmignore": "helm",
+        ".justfile": "just",
+        ".mcp.json": "mcp",
+        ".node-version": "package-json",
+        ".npmignore": "npm",
+        ".npmrc": "npm",
+        ".nuxtignore": "nuxt",
+        ".nuxtrc": "nuxt",
+        ".nvmrc": "package-json",
+        ".nxignore": "nx",
+        ".oxfmtrc": "oxc",
+        ".oxfmtrc.json": "oxc",
+        ".oxfmtrc.jsonc": "oxc",
+        ".oxlintrc": "oxc",
+        ".oxlintrc.json": "oxc",
+        ".oxlintrc.jsonc": "oxc",
+        ".pnpmfile.cjs": "pnpm",
+        ".prettierignore": "prettier",
+        ".prettierrc": "prettier",
+        ".prettierrc.cjs": "prettier",
+        ".prettierrc.cts": "prettier",
+        ".prettierrc.js": "prettier",
+        ".prettierrc.json": "prettier",
+        ".prettierrc.json5": "prettier",
+        ".prettierrc.jsonc": "prettier",
+        ".prettierrc.mjs": "prettier",
+        ".prettierrc.mts": "prettier",
+        ".prettierrc.toml": "prettier",
+        ".prettierrc.ts": "prettier",
+        ".prettierrc.yaml": "prettier",
+        ".prettierrc.yml": "prettier",
+        ".profile": "bash",
+        ".renovaterc": "renovate",
+        ".renovaterc.json": "renovate",
+        ".rustfmt.toml": "rust",
+        ".vercelignore": "vercel",
+        ".yarnrc": "yarn",
+        ".yarnrc.yml": "yarn",
+        ".zprofile": "bash",
+        ".zshenv": "bash",
+        ".zshrc": "bash",
+        "AGENT.md": "agents",
+        "AGENTS.md": "agents",
+        "Agent.md": "agents",
+        "Agents.md": "agents",
+        "CARGO.lock": "cargo-lock",
+        "CARGO.toml": "cargo",
+        "CHANGELOG": "changelog",
+        "CHANGELOG.adoc": "changelog",
+        "CHANGELOG.markdown": "changelog",
+        "CHANGELOG.md": "changelog",
+        "CHANGELOG.rst": "changelog",
+        "CHANGELOG.txt": "changelog",
+        "CHANGES": "changelog",
+        "CHANGES.adoc": "changelog",
+        "CHANGES.markdown": "changelog",
+        "CHANGES.md": "changelog",
+        "CHANGES.rst": "changelog",
+        "CHANGES.txt": "changelog",
+        "CHART.lock": "helm",
+        "CHART.yaml": "helm",
+        "CLAUDE.local.md": "claude",
+        "CLAUDE.md": "claude",
+        "CMAKELISTS.txt": "cmake",
+        "CMakeLists.txt": "cmake",
+        "CODEOWNERS": "codeowners",
+        "CONTAINERFILE": "docker",
+        "COPYING": "license",
+        "Cargo.lock": "cargo-lock",
+        "Cargo.toml": "cargo",
+        "Changelog": "changelog",
+        "Changelog.adoc": "changelog",
+        "Changelog.markdown": "changelog",
+        "Changelog.md": "changelog",
+        "Changelog.rst": "changelog",
+        "Changelog.txt": "changelog",
+        "Changes": "changelog",
+        "Changes.adoc": "changelog",
+        "Changes.markdown": "changelog",
+        "Changes.md": "changelog",
+        "Changes.rst": "changelog",
+        "Changes.txt": "changelog",
+        "Chart.lock": "helm",
+        "Chart.yaml": "helm",
+        "Claude.local.md": "claude",
+        "Claude.md": "claude",
+        "Cmakelists.txt": "cmake",
+        "Codeowners": "codeowners",
+        "Containerfile": "docker",
+        "Copying": "license",
+        "DOCKERFILE": "docker",
+        "Dockerfile": "docker",
+        "GEMFILE": "ruby",
+        "GEMFILE.lock": "ruby",
+        "GEMINI.md": "gemini",
+        "GNUMAKEFILE": "makefile",
+        "GNUmakefile": "makefile",
+        "Gemfile": "ruby",
+        "Gemfile.lock": "ruby",
+        "Gemini.md": "gemini",
+        "Gnumakefile": "makefile",
+        "HISTORY": "changelog",
+        "HISTORY.adoc": "changelog",
+        "HISTORY.markdown": "changelog",
+        "HISTORY.md": "changelog",
+        "HISTORY.rst": "changelog",
+        "HISTORY.txt": "changelog",
+        "History": "changelog",
+        "History.adoc": "changelog",
+        "History.markdown": "changelog",
+        "History.md": "changelog",
+        "History.rst": "changelog",
+        "History.txt": "changelog",
+        "JENKINSFILE": "jenkins",
+        "Jenkinsfile": "jenkins",
+        "LICENCE": "license",
+        "LICENCE-APACHE": "license",
+        "LICENCE-BSD": "license",
+        "LICENCE-CC0": "license",
+        "LICENCE-GPL": "license",
+        "LICENCE-ISC": "license",
+        "LICENCE-MIT": "license",
+        "LICENCE-UNLICENSE": "license",
+        "LICENCE.adoc": "license",
+        "LICENCE.markdown": "license",
+        "LICENCE.md": "license",
+        "LICENCE.rst": "license",
+        "LICENCE.txt": "license",
+        "LICENSE": "license",
+        "LICENSE-APACHE": "license",
+        "LICENSE-BSD": "license",
+        "LICENSE-CC0": "license",
+        "LICENSE-GPL": "license",
+        "LICENSE-ISC": "license",
+        "LICENSE-MIT": "license",
+        "LICENSE-UNLICENSE": "license",
+        "LICENSE.adoc": "license",
+        "LICENSE.markdown": "license",
+        "LICENSE.md": "license",
+        "LICENSE.rst": "license",
+        "LICENSE.txt": "license",
+        "Licence": "license",
+        "Licence-apache": "license",
+        "Licence-bsd": "license",
+        "Licence-cc0": "license",
+        "Licence-gpl": "license",
+        "Licence-isc": "license",
+        "Licence-mit": "license",
+        "Licence-unlicense": "license",
+        "Licence.adoc": "license",
+        "Licence.markdown": "license",
+        "Licence.md": "license",
+        "Licence.rst": "license",
+        "Licence.txt": "license",
+        "License": "license",
+        "License-apache": "license",
+        "License-bsd": "license",
+        "License-cc0": "license",
+        "License-gpl": "license",
+        "License-isc": "license",
+        "License-mit": "license",
+        "License-unlicense": "license",
+        "License.adoc": "license",
+        "License.markdown": "license",
+        "License.md": "license",
+        "License.rst": "license",
+        "License.txt": "license",
+        "MAKEFILE": "makefile",
+        "Makefile": "makefile",
+        "PIPFILE": "python",
+        "PODFILE": "ruby",
+        "Pipfile": "python",
+        "Podfile": "ruby",
+        "RAKEFILE": "ruby",
+        "README": "readme",
+        "README.adoc": "readme",
+        "README.markdown": "readme",
+        "README.md": "readme",
+        "README.rst": "readme",
+        "README.txt": "readme",
+        "Rakefile": "ruby",
+        "Readme": "readme",
+        "Readme.adoc": "readme",
+        "Readme.markdown": "readme",
+        "Readme.md": "readme",
+        "Readme.rst": "readme",
+        "Readme.txt": "readme",
+        "SKILL.md": "agents",
+        "Skill.md": "agents",
+        "TODO": "todo",
+        "TODO.adoc": "todo",
+        "TODO.markdown": "todo",
+        "TODO.md": "todo",
+        "TODO.rst": "todo",
+        "TODO.txt": "todo",
+        "Todo": "todo",
+        "Todo.adoc": "todo",
+        "Todo.markdown": "todo",
+        "Todo.md": "todo",
+        "Todo.rst": "todo",
+        "Todo.txt": "todo",
+        "agent.md": "agents",
+        "agents.md": "agents",
+        "angular.json": "angular",
+        "ansible.cfg": "ansible",
+        "artisan": "laravel",
+        "astro.config.cjs": "astro",
+        "astro.config.cts": "astro",
+        "astro.config.js": "astro",
+        "astro.config.mjs": "astro",
+        "astro.config.mts": "astro",
+        "astro.config.ts": "astro",
+        "babel.config.cjs": "babel",
+        "babel.config.cts": "babel",
+        "babel.config.js": "babel",
+        "babel.config.json": "babel",
+        "babel.config.mjs": "babel",
+        "babel.config.mts": "babel",
+        "babel.config.ts": "babel",
+        "biome.json": "biome",
+        "biome.jsonc": "biome",
+        "bun.lock": "bun",
+        "bun.lockb": "bun",
+        "bunfig.toml": "bun",
+        "cargo.lock": "cargo-lock",
+        "cargo.toml": "cargo",
+        "changelog": "changelog",
+        "changelog.adoc": "changelog",
+        "changelog.markdown": "changelog",
+        "changelog.md": "changelog",
+        "changelog.rst": "changelog",
+        "changelog.txt": "changelog",
+        "changes": "changelog",
+        "changes.adoc": "changelog",
+        "changes.markdown": "changelog",
+        "changes.md": "changelog",
+        "changes.rst": "changelog",
+        "changes.txt": "changelog",
+        "chart.lock": "helm",
+        "chart.yaml": "helm",
+        "claude.local.md": "claude",
+        "claude.md": "claude",
+        "clippy.toml": "rust",
+        "cmakelists.txt": "cmake",
+        "codeowners": "codeowners",
+        "compose.yaml": "docker-compose",
+        "compose.yml": "docker-compose",
+        "composer.json": "php",
+        "containerfile": "docker",
+        "copilot-instructions.md": "copilot",
+        "copying": "license",
+        "cypress.config.cjs": "cypress",
+        "cypress.config.cts": "cypress",
+        "cypress.config.js": "cypress",
+        "cypress.config.mjs": "cypress",
+        "cypress.config.mts": "cypress",
+        "cypress.config.ts": "cypress",
+        "cypress.json": "cypress",
+        "deno.json": "deno",
+        "deno.jsonc": "deno",
+        "deno.lock": "deno",
+        "dependabot.yaml": "dependabot",
+        "dependabot.yml": "dependabot",
+        "docker-compose.yaml": "docker-compose",
+        "docker-compose.yml": "docker-compose",
+        "dockerfile": "docker",
+        "drizzle.config.cjs": "drizzle-orm",
+        "drizzle.config.cts": "drizzle-orm",
+        "drizzle.config.js": "drizzle-orm",
+        "drizzle.config.json": "drizzle-orm",
+        "drizzle.config.mjs": "drizzle-orm",
+        "drizzle.config.mts": "drizzle-orm",
+        "drizzle.config.ts": "drizzle-orm",
+        "esbuild.config.cjs": "esbuild",
+        "esbuild.config.cts": "esbuild",
+        "esbuild.config.js": "esbuild",
+        "esbuild.config.mjs": "esbuild",
+        "esbuild.config.mts": "esbuild",
+        "esbuild.config.ts": "esbuild",
+        "eslint.config.cjs": "eslint",
+        "eslint.config.cts": "eslint",
+        "eslint.config.js": "eslint",
+        "eslint.config.mjs": "eslint",
+        "eslint.config.mts": "eslint",
+        "eslint.config.ts": "eslint",
+        "firebase.json": "firebase",
+        "firestore.rules": "firebase",
+        "gatsby-browser.cjs": "gatsby",
+        "gatsby-browser.cts": "gatsby",
+        "gatsby-browser.js": "gatsby",
+        "gatsby-browser.jsx": "gatsby",
+        "gatsby-browser.mjs": "gatsby",
+        "gatsby-browser.mts": "gatsby",
+        "gatsby-browser.ts": "gatsby",
+        "gatsby-browser.tsx": "gatsby",
+        "gatsby-config.cjs": "gatsby",
+        "gatsby-config.cts": "gatsby",
+        "gatsby-config.js": "gatsby",
+        "gatsby-config.jsx": "gatsby",
+        "gatsby-config.mjs": "gatsby",
+        "gatsby-config.mts": "gatsby",
+        "gatsby-config.ts": "gatsby",
+        "gatsby-config.tsx": "gatsby",
+        "gatsby-node.cjs": "gatsby",
+        "gatsby-node.cts": "gatsby",
+        "gatsby-node.js": "gatsby",
+        "gatsby-node.jsx": "gatsby",
+        "gatsby-node.mjs": "gatsby",
+        "gatsby-node.mts": "gatsby",
+        "gatsby-node.ts": "gatsby",
+        "gatsby-node.tsx": "gatsby",
+        "gatsby-ssr.cjs": "gatsby",
+        "gatsby-ssr.cts": "gatsby",
+        "gatsby-ssr.js": "gatsby",
+        "gatsby-ssr.jsx": "gatsby",
+        "gatsby-ssr.mjs": "gatsby",
+        "gatsby-ssr.mts": "gatsby",
+        "gatsby-ssr.ts": "gatsby",
+        "gatsby-ssr.tsx": "gatsby",
+        "gemfile": "ruby",
+        "gemfile.lock": "ruby",
+        "gemini.md": "gemini",
+        "gnumakefile": "makefile",
+        "go.mod": "go",
+        "go.sum": "go",
+        "go.work": "go",
+        "go.work.sum": "go",
+        "gradle.properties": "gradle",
+        "gradlew": "gradle",
+        "gradlew.bat": "gradle",
+        "helmfile.yaml": "helm",
+        "history": "changelog",
+        "history.adoc": "changelog",
+        "history.markdown": "changelog",
+        "history.md": "changelog",
+        "history.rst": "changelog",
+        "history.txt": "changelog",
+        "jenkinsfile": "jenkins",
+        "jest.config.cjs": "jest",
+        "jest.config.cts": "jest",
+        "jest.config.js": "jest",
+        "jest.config.json": "jest",
+        "jest.config.mjs": "jest",
+        "jest.config.mts": "jest",
+        "jest.config.ts": "jest",
+        "jest.setup.cjs": "jest",
+        "jest.setup.cts": "jest",
+        "jest.setup.js": "jest",
+        "jest.setup.mjs": "jest",
+        "jest.setup.mts": "jest",
+        "jest.setup.ts": "jest",
+        "jsconfig.json": "javascript-config",
+        "justfile": "just",
+        "kustomization.yaml": "kubernetes",
+        "kustomization.yml": "kubernetes",
+        "licence": "license",
+        "licence-apache": "license",
+        "licence-bsd": "license",
+        "licence-cc0": "license",
+        "licence-gpl": "license",
+        "licence-isc": "license",
+        "licence-mit": "license",
+        "licence-unlicense": "license",
+        "licence.adoc": "license",
+        "licence.markdown": "license",
+        "licence.md": "license",
+        "licence.rst": "license",
+        "licence.txt": "license",
+        "license": "license",
+        "license-apache": "license",
+        "license-bsd": "license",
+        "license-cc0": "license",
+        "license-gpl": "license",
+        "license-isc": "license",
+        "license-mit": "license",
+        "license-unlicense": "license",
+        "license.adoc": "license",
+        "license.markdown": "license",
+        "license.md": "license",
+        "license.rst": "license",
+        "license.txt": "license",
+        "llms.txt": "agents",
+        "makefile": "makefile",
+        "manage.py": "django",
+        "mcp.json": "mcp",
+        "mcp_config.json": "mcp",
+        "nest-cli.json": "nest",
+        "netlify.toml": "netlify",
+        "next-env.d.ts": "next",
+        "next.config.cjs": "next",
+        "next.config.cts": "next",
+        "next.config.js": "next",
+        "next.config.mjs": "next",
+        "next.config.mts": "next",
+        "next.config.ts": "next",
+        "nginx.conf": "nginx",
+        "npm-shrinkwrap.json": "npm-lock",
+        "nuxt.config.cjs": "nuxt",
+        "nuxt.config.cts": "nuxt",
+        "nuxt.config.js": "nuxt",
+        "nuxt.config.mjs": "nuxt",
+        "nuxt.config.mts": "nuxt",
+        "nuxt.config.ts": "nuxt",
+        "nx.json": "nx",
+        "oxfmt.config.cjs": "oxc",
+        "oxfmt.config.cts": "oxc",
+        "oxfmt.config.js": "oxc",
+        "oxfmt.config.mjs": "oxc",
+        "oxfmt.config.mts": "oxc",
+        "oxfmt.config.ts": "oxc",
+        "oxlint.config.cjs": "oxc",
+        "oxlint.config.cts": "oxc",
+        "oxlint.config.js": "oxc",
+        "oxlint.config.mjs": "oxc",
+        "oxlint.config.mts": "oxc",
+        "oxlint.config.ts": "oxc",
+        "package-lock.json": "npm-lock",
+        "package.json": "package-json",
+        "pipfile": "python",
+        "playbook.yaml": "ansible",
+        "playbook.yml": "ansible",
+        "playwright.config.cjs": "playwright",
+        "playwright.config.cts": "playwright",
+        "playwright.config.js": "playwright",
+        "playwright.config.mjs": "playwright",
+        "playwright.config.mts": "playwright",
+        "playwright.config.ts": "playwright",
+        "pnpm-lock.yaml": "pnpm-lock",
+        "pnpm-workspace.yaml": "pnpm",
+        "podfile": "ruby",
+        "prettier.config.cjs": "prettier",
+        "prettier.config.cts": "prettier",
+        "prettier.config.js": "prettier",
+        "prettier.config.mjs": "prettier",
+        "prettier.config.mts": "prettier",
+        "prettier.config.ts": "prettier",
+        "pubspec.lock": "flutter",
+        "pubspec.yaml": "flutter",
+        "pyproject.toml": "python",
+        "rakefile": "ruby",
+        "readme": "readme",
+        "readme.adoc": "readme",
+        "readme.markdown": "readme",
+        "readme.md": "readme",
+        "readme.rst": "readme",
+        "readme.txt": "readme",
+        "remix.config.cjs": "remix",
+        "remix.config.cts": "remix",
+        "remix.config.js": "remix",
+        "remix.config.mjs": "remix",
+        "remix.config.mts": "remix",
+        "remix.config.ts": "remix",
+        "renovate.json": "renovate",
+        "renovate.json5": "renovate",
+        "requirements.txt": "python",
+        "rolldown.config.cjs": "rolldown",
+        "rolldown.config.cts": "rolldown",
+        "rolldown.config.js": "rolldown",
+        "rolldown.config.json": "rolldown",
+        "rolldown.config.mjs": "rolldown",
+        "rolldown.config.mts": "rolldown",
+        "rolldown.config.ts": "rolldown",
+        "rollup.config.cjs": "rollup",
+        "rollup.config.cts": "rollup",
+        "rollup.config.js": "rollup",
+        "rollup.config.mjs": "rollup",
+        "rollup.config.mts": "rollup",
+        "rollup.config.ts": "rollup",
+        "rust-toolchain": "rust",
+        "rust-toolchain.toml": "rust",
+        "rustfmt.toml": "rust",
+        "skaffold.yaml": "kubernetes",
+        "skill.md": "agents",
+        "svelte.config.cjs": "svelte",
+        "svelte.config.cts": "svelte",
+        "svelte.config.js": "svelte",
+        "svelte.config.mjs": "svelte",
+        "svelte.config.mts": "svelte",
+        "svelte.config.ts": "svelte",
+        "tailwind.config.cjs": "tailwind",
+        "tailwind.config.cts": "tailwind",
+        "tailwind.config.js": "tailwind",
+        "tailwind.config.mjs": "tailwind",
+        "tailwind.config.mts": "tailwind",
+        "tailwind.config.ts": "tailwind",
+        "tauri.android.conf.json": "tauri",
+        "tauri.conf.json": "tauri",
+        "tauri.conf.json5": "tauri",
+        "tauri.ios.conf.json": "tauri",
+        "tauri.linux.conf.json": "tauri",
+        "tauri.macos.conf.json": "tauri",
+        "tauri.windows.conf.json": "tauri",
+        "todo": "todo",
+        "todo.adoc": "todo",
+        "todo.markdown": "todo",
+        "todo.md": "todo",
+        "todo.rst": "todo",
+        "todo.txt": "todo",
+        "tsconfig.app.json": "typescript-config",
+        "tsconfig.base.json": "typescript-config",
+        "tsconfig.build.json": "typescript-config",
+        "tsconfig.eslint.json": "typescript-config",
+        "tsconfig.json": "typescript-config",
+        "tsconfig.lib.json": "typescript-config",
+        "tsconfig.node.json": "typescript-config",
+        "tsconfig.spec.json": "typescript-config",
+        "tsconfig.test.json": "typescript-config",
+        "tsconfig.web.json": "typescript-config",
+        "tsconfig.worker.json": "typescript-config",
+        "tsdown.config.cjs": "rolldown",
+        "tsdown.config.cts": "rolldown",
+        "tsdown.config.js": "rolldown",
+        "tsdown.config.json": "rolldown",
+        "tsdown.config.mjs": "rolldown",
+        "tsdown.config.mts": "rolldown",
+        "tsdown.config.ts": "rolldown",
+        "turbo.json": "turbo",
+        "turbo.jsonc": "turbo",
+        "vercel.json": "vercel",
+        "vite.config.cjs": "vite",
+        "vite.config.cts": "vite",
+        "vite.config.js": "vite",
+        "vite.config.mjs": "vite",
+        "vite.config.mts": "vite",
+        "vite.config.ts": "vite",
+        "vitest.config.cjs": "vitest",
+        "vitest.config.cts": "vitest",
+        "vitest.config.js": "vitest",
+        "vitest.config.mjs": "vitest",
+        "vitest.config.mts": "vitest",
+        "vitest.config.ts": "vitest",
+        "vitest.workspace.cjs": "vitest",
+        "vitest.workspace.cts": "vitest",
+        "vitest.workspace.js": "vitest",
+        "vitest.workspace.json": "vitest",
+        "vitest.workspace.mjs": "vitest",
+        "vitest.workspace.mts": "vitest",
+        "vitest.workspace.ts": "vitest",
+        "vue.config.cjs": "vue",
+        "vue.config.cts": "vue",
+        "vue.config.js": "vue",
+        "vue.config.mjs": "vue",
+        "vue.config.mts": "vue",
+        "vue.config.ts": "vue",
+        "webpack.config.cjs": "webpack",
+        "webpack.config.cts": "webpack",
+        "webpack.config.js": "webpack",
+        "webpack.config.mjs": "webpack",
+        "webpack.config.mts": "webpack",
+        "webpack.config.ts": "webpack",
+        "wrangler.json": "cloudflare",
+        "wrangler.jsonc": "cloudflare",
+        "wrangler.toml": "cloudflare",
+        "yarn.lock": "yarn-lock"
+      },
+      "file_suffixes": {
+        "3MF": "3d",
+        "3mf": "3d",
+        "7Z": "zip",
+        "7z": "zip",
+        "A": "binary",
+        "AAC": "audio",
+        "ACCDB": "database",
+        "ADOC": "text",
+        "AI": "adobe-ai",
+        "APK": "exe",
+        "APP": "exe",
+        "APPIMAGE": "exe",
+        "ASM": "assembly",
+        "ASTRO": "astro",
+        "AVI": "video",
+        "AVIF": "image",
+        "BASH": "bash",
+        "BAT": "powershell",
+        "BIN": "binary",
+        "BLEND": "blender",
+        "BMP": "image",
+        "BZ2": "zip",
+        "C": "c",
+        "CABAL": "haskell",
+        "CC": "cpp",
+        "CER": "certificate",
+        "CFG": "config",
+        "CJS": "javascript",
+        "CJSX": "javascript-react",
+        "CLASS": "java",
+        "CLJ": "clojure",
+        "CLJC": "clojure",
+        "CLJS": "clojure",
+        "CMAKE": "cmake",
+        "CMD": "powershell",
+        "COFFEE": "coffeescript",
+        "CONF": "config",
+        "CONFIG": "config",
+        "CPP": "cpp",
+        "CR": "crystal",
+        "CRT": "certificate",
+        "CS": "csharp",
+        "CSPROJ": "csharp",
+        "CSS": "css",
+        "CSV": "csv",
+        "CSX": "csharp",
+        "CTS": "typescript",
+        "CTSX": "typescript-react",
+        "CU": "cuda",
+        "CXX": "cpp",
+        "DART": "dart",
+        "DAT": "binary",
+        "DB": "database",
+        "DEB": "exe",
+        "DESKTOP": "config",
+        "DIFF": "git",
+        "DLL": "binary",
+        "DMG": "exe",
+        "DOC": "ms-word",
+        "DOCKERFILE": "docker",
+        "DOCX": "ms-word",
+        "DYLIB": "binary",
+        "EDN": "clojure",
+        "EEX": "elixir",
+        "ELM": "elm",
+        "ENV": "env",
+        "ERB": "ruby",
+        "ERL": "erlang",
+        "EX": "elixir",
+        "EXE": "exe",
+        "EXS": "elixir",
+        "F03": "fortran",
+        "F08": "fortran",
+        "F90": "fortran",
+        "F95": "fortran",
+        "FBX": "3d",
+        "FIG": "figma",
+        "FISH": "bash",
+        "FLAC": "audio",
+        "FRAG": "shader",
+        "FS": "fsharp",
+        "FSI": "fsharp",
+        "FSPROJ": "fsharp",
+        "FSX": "fsharp",
+        "GD": "godot",
+        "GEMSPEC": "ruby",
+        "GEOJSON": "json",
+        "GIF": "image",
+        "GLB": "3d",
+        "GLEAM": "gleam",
+        "GLSL": "shader",
+        "GLTF": "3d",
+        "GO": "go",
+        "GODOT": "godot",
+        "GQL": "graphql",
+        "GRADLE": "gradle",
+        "GRAPHQL": "graphql",
+        "GRAPHQLS": "graphql",
+        "GROOVY": "groovy",
+        "GZ": "zip",
+        "H": "c-header",
+        "HANDLEBARS": "html",
+        "HBS": "html",
+        "HCL": "terraform",
+        "HEEX": "elixir",
+        "HEIC": "image",
+        "HEIF": "image",
+        "HH": "c-header",
+        "HLSL": "shader",
+        "HPP": "c-header",
+        "HRL": "erlang",
+        "HS": "haskell",
+        "HTM": "html",
+        "HTML": "html",
+        "HTTP": "http",
+        "HURL": "http",
+        "HXX": "c-header",
+        "ICO": "image",
+        "INI": "config",
+        "IPYNB": "jupyter",
+        "JAR": "java",
+        "JAVA": "java",
+        "JKS": "key",
+        "JL": "julia",
+        "JP2": "image",
+        "JPEG": "image",
+        "JPG": "image",
+        "JS": "javascript",
+        "JSON": "json",
+        "JSON5": "json",
+        "JSONC": "json",
+        "JSONL": "json",
+        "JSX": "javascript-react",
+        "JUST": "just",
+        "JXL": "image",
+        "KEY": "key",
+        "KT": "kotlin",
+        "KTS": "kotlin",
+        "LESS": "less",
+        "LHS": "haskell",
+        "LOCK": "lock",
+        "LOG": "log",
+        "LUA": "lua",
+        "LUAU": "lua",
+        "M": "objective-c",
+        "M4A": "audio",
+        "M4V": "video",
+        "MAP": "json",
+        "MARKDOWN": "markdown",
+        "MD": "markdown",
+        "MDB": "database",
+        "MDC": "cursor",
+        "MDX": "markdown",
+        "METAL": "shader",
+        "MJS": "javascript",
+        "MJSX": "javascript-react",
+        "MK": "makefile",
+        "MKV": "video",
+        "ML": "ocaml",
+        "MLI": "ocaml",
+        "MM": "objective-c",
+        "MOV": "video",
+        "MP3": "audio",
+        "MP4": "video",
+        "MSI": "exe",
+        "MTS": "typescript",
+        "MTSX": "typescript-react",
+        "NDJSON": "json",
+        "NIM": "nim",
+        "NIMBLE": "nim",
+        "NIMS": "nim",
+        "NIX": "nix",
+        "NU": "bash",
+        "O": "binary",
+        "OBJ": "3d",
+        "ODIN": "odin",
+        "ODP": "ms-powerpoint",
+        "ODS": "ms-excel",
+        "ODT": "ms-word",
+        "OGG": "audio",
+        "OPUS": "audio",
+        "ORG": "text",
+        "OTF": "font",
+        "P12": "key",
+        "PATCH": "git",
+        "PCSS": "css",
+        "PDF": "pdf",
+        "PEM": "key",
+        "PHP": "php",
+        "PL": "perl",
+        "PLIST": "xml",
+        "PM": "perl",
+        "PNG": "image",
+        "POSTCSS": "css",
+        "PPT": "ms-powerpoint",
+        "PPTX": "ms-powerpoint",
+        "PREFAB": "unity",
+        "PRISMA": "prisma",
+        "PROPERTIES": "properties",
+        "PROTO": "proto",
+        "PS1": "powershell",
+        "PSD": "adobe-ps",
+        "PSD1": "powershell",
+        "PSM1": "powershell",
+        "PUB": "key",
+        "PY": "python",
+        "PYI": "python",
+        "PYW": "python",
+        "QOI": "image",
+        "R": "r",
+        "RAR": "zip",
+        "RB": "ruby",
+        "REST": "http",
+        "RMD": "r",
+        "RPM": "exe",
+        "RS": "rust",
+        "RST": "text",
+        "RTF": "text",
+        "S": "assembly",
+        "SASS": "sass",
+        "SBT": "scala",
+        "SC": "scala",
+        "SCALA": "scala",
+        "SCSS": "sass",
+        "SERVICE": "config",
+        "SH": "bash",
+        "SKETCH": "sketch",
+        "SLN": "csharp",
+        "SLNX": "csharp",
+        "SNAP": "text",
+        "SO": "binary",
+        "SOL": "solidity",
+        "SQL": "database",
+        "SQLITE": "database",
+        "SQLITE3": "database",
+        "STEP": "3d",
+        "STL": "3d",
+        "SVELTE": "svelte",
+        "SVG": "svg",
+        "SWIFT": "swift",
+        "TAR": "zip",
+        "TEX": "text",
+        "TF": "terraform",
+        "TFVARS": "terraform",
+        "TGZ": "zip",
+        "TIFF": "image",
+        "TOML": "toml",
+        "TRES": "godot",
+        "TS": "typescript",
+        "TSCN": "godot",
+        "TSV": "csv",
+        "TSX": "typescript-react",
+        "TTF": "font",
+        "TXT": "text",
+        "UNITY": "unity",
+        "UNITYPACKAGE": "unity",
+        "USDZ": "3d",
+        "VALA": "vala",
+        "VERT": "shader",
+        "VUE": "vue",
+        "WASM": "web-assembly",
+        "WAT": "web-assembly",
+        "WAV": "audio",
+        "WEBM": "video",
+        "WEBMANIFEST": "json",
+        "WEBP": "image",
+        "WGSL": "shader",
+        "WMA": "audio",
+        "WMV": "video",
+        "WOFF": "font",
+        "WOFF2": "font",
+        "XD": "adobe-xd",
+        "XHTML": "html",
+        "XLS": "ms-excel",
+        "XLSX": "ms-excel",
+        "XML": "xml",
+        "XSD": "xml",
+        "XSL": "xml",
+        "XZ": "zip",
+        "YAML": "yaml",
+        "YML": "yaml",
+        "ZIG": "zig",
+        "ZIP": "zip",
+        "ZON": "zig",
+        "ZSH": "bash",
+        "ZST": "zip",
+        "a": "binary",
+        "aac": "audio",
+        "accdb": "database",
+        "adoc": "text",
+        "ai": "adobe-ai",
+        "apk": "exe",
+        "app": "exe",
+        "appimage": "exe",
+        "asm": "assembly",
+        "astro": "astro",
+        "avi": "video",
+        "avif": "image",
+        "bash": "bash",
+        "bat": "powershell",
+        "bin": "binary",
+        "blade.php": "laravel",
+        "blend": "blender",
+        "bmp": "image",
+        "bz2": "zip",
+        "c": "c",
+        "cabal": "haskell",
+        "cc": "cpp",
+        "cer": "certificate",
+        "cfg": "config",
+        "cjs": "javascript",
+        "cjsx": "javascript-react",
+        "class": "java",
+        "clj": "clojure",
+        "cljc": "clojure",
+        "cljs": "clojure",
+        "cmake": "cmake",
+        "cmd": "powershell",
+        "coffee": "coffeescript",
+        "conf": "config",
+        "config": "config",
+        "config.cjs": "javascript-config",
+        "config.cts": "typescript-config",
+        "config.js": "javascript-config",
+        "config.mjs": "javascript-config",
+        "config.mts": "typescript-config",
+        "config.ts": "typescript-config",
+        "cpp": "cpp",
+        "cr": "crystal",
+        "crt": "certificate",
+        "cs": "csharp",
+        "csproj": "csharp",
+        "css": "css",
+        "csv": "csv",
+        "csx": "csharp",
+        "cts": "typescript",
+        "ctsx": "typescript-react",
+        "cu": "cuda",
+        "cxx": "cpp",
+        "cy.js": "cypress",
+        "cy.jsx": "cypress",
+        "cy.ts": "cypress",
+        "cy.tsx": "cypress",
+        "d.cts": "typescript-def",
+        "d.mts": "typescript-def",
+        "d.ts": "typescript-def",
+        "dart": "dart",
+        "dat": "binary",
+        "db": "database",
+        "deb": "exe",
+        "desktop": "config",
+        "diff": "git",
+        "dll": "binary",
+        "dmg": "exe",
+        "doc": "ms-word",
+        "dockerfile": "docker",
+        "docx": "ms-word",
+        "dylib": "binary",
+        "edn": "clojure",
+        "eex": "elixir",
+        "elm": "elm",
+        "env": "env",
+        "erb": "ruby",
+        "erl": "erlang",
+        "ex": "elixir",
+        "exe": "exe",
+        "exs": "elixir",
+        "f03": "fortran",
+        "f08": "fortran",
+        "f90": "fortran",
+        "f95": "fortran",
+        "fbx": "3d",
+        "fig": "figma",
+        "fish": "bash",
+        "flac": "audio",
+        "frag": "shader",
+        "fs": "fsharp",
+        "fsi": "fsharp",
+        "fsproj": "fsharp",
+        "fsx": "fsharp",
+        "gd": "godot",
+        "gemspec": "ruby",
+        "geojson": "json",
+        "gif": "image",
+        "glb": "3d",
+        "gleam": "gleam",
+        "glsl": "shader",
+        "gltf": "3d",
+        "go": "go",
+        "godot": "godot",
+        "gql": "graphql",
+        "gradle": "gradle",
+        "gradle.kts": "gradle",
+        "graphql": "graphql",
+        "graphqls": "graphql",
+        "groovy": "groovy",
+        "gz": "zip",
+        "h": "c-header",
+        "handlebars": "html",
+        "hbs": "html",
+        "hcl": "terraform",
+        "heex": "elixir",
+        "heic": "image",
+        "heif": "image",
+        "hh": "c-header",
+        "hlsl": "shader",
+        "hpp": "c-header",
+        "hrl": "erlang",
+        "hs": "haskell",
+        "htm": "html",
+        "html": "html",
+        "http": "http",
+        "hurl": "http",
+        "hxx": "c-header",
+        "ico": "image",
+        "ini": "config",
+        "ipynb": "jupyter",
+        "jar": "java",
+        "java": "java",
+        "jks": "key",
+        "jl": "julia",
+        "jp2": "image",
+        "jpeg": "image",
+        "jpg": "image",
+        "js": "javascript",
+        "json": "json",
+        "json5": "json",
+        "jsonc": "json",
+        "jsonl": "json",
+        "jsx": "javascript-react",
+        "just": "just",
+        "jxl": "image",
+        "key": "key",
+        "kt": "kotlin",
+        "kts": "kotlin",
+        "less": "less",
+        "lhs": "haskell",
+        "lock": "lock",
+        "log": "log",
+        "lua": "lua",
+        "luau": "lua",
+        "m": "objective-c",
+        "m4a": "audio",
+        "m4v": "video",
+        "map": "json",
+        "markdown": "markdown",
+        "md": "markdown",
+        "mdb": "database",
+        "mdc": "cursor",
+        "mdx": "markdown",
+        "metal": "shader",
+        "mjs": "javascript",
+        "mjsx": "javascript-react",
+        "mk": "makefile",
+        "mkv": "video",
+        "ml": "ocaml",
+        "mli": "ocaml",
+        "mm": "objective-c",
+        "mov": "video",
+        "mp3": "audio",
+        "mp4": "video",
+        "msi": "exe",
+        "mts": "typescript",
+        "mtsx": "typescript-react",
+        "ndjson": "json",
+        "nim": "nim",
+        "nimble": "nim",
+        "nims": "nim",
+        "nix": "nix",
+        "nu": "bash",
+        "o": "binary",
+        "obj": "3d",
+        "odin": "odin",
+        "odp": "ms-powerpoint",
+        "ods": "ms-excel",
+        "odt": "ms-word",
+        "ogg": "audio",
+        "opus": "audio",
+        "org": "text",
+        "otf": "font",
+        "p12": "key",
+        "patch": "git",
+        "pcss": "css",
+        "pdf": "pdf",
+        "pem": "key",
+        "php": "php",
+        "pl": "perl",
+        "plist": "xml",
+        "pm": "perl",
+        "png": "image",
+        "postcss": "css",
+        "ppt": "ms-powerpoint",
+        "pptx": "ms-powerpoint",
+        "prefab": "unity",
+        "prisma": "prisma",
+        "properties": "properties",
+        "proto": "proto",
+        "ps1": "powershell",
+        "psd": "adobe-ps",
+        "psd1": "powershell",
+        "psm1": "powershell",
+        "pub": "key",
+        "py": "python",
+        "pyi": "python",
+        "pyw": "python",
+        "qoi": "image",
+        "r": "r",
+        "rar": "zip",
+        "rb": "ruby",
+        "rest": "http",
+        "rmd": "r",
+        "rpm": "exe",
+        "rs": "rust",
+        "rst": "text",
+        "rtf": "text",
+        "s": "assembly",
+        "sass": "sass",
+        "sbt": "scala",
+        "sc": "scala",
+        "scala": "scala",
+        "scss": "sass",
+        "service": "config",
+        "sh": "bash",
+        "sketch": "sketch",
+        "sln": "csharp",
+        "slnx": "csharp",
+        "snap": "text",
+        "so": "binary",
+        "sol": "solidity",
+        "spec.cjs": "javascript-test",
+        "spec.cts": "typescript-test",
+        "spec.js": "javascript-test",
+        "spec.jsx": "javascript-test",
+        "spec.mjs": "javascript-test",
+        "spec.mts": "typescript-test",
+        "spec.ts": "typescript-test",
+        "spec.tsx": "typescript-test",
+        "sql": "database",
+        "sqlite": "database",
+        "sqlite3": "database",
+        "step": "3d",
+        "stl": "3d",
+        "stories.js": "storybook",
+        "stories.jsx": "storybook",
+        "stories.mdx": "storybook",
+        "stories.ts": "storybook",
+        "stories.tsx": "storybook",
+        "svelte": "svelte",
+        "svg": "svg",
+        "swift": "swift",
+        "tar": "zip",
+        "test.cjs": "javascript-test",
+        "test.cts": "typescript-test",
+        "test.js": "javascript-test",
+        "test.jsx": "javascript-test",
+        "test.mjs": "javascript-test",
+        "test.mts": "typescript-test",
+        "test.ts": "typescript-test",
+        "test.tsx": "typescript-test",
+        "tex": "text",
+        "tf": "terraform",
+        "tfvars": "terraform",
+        "tgz": "zip",
+        "tiff": "image",
+        "toml": "toml",
+        "tres": "godot",
+        "ts": "typescript",
+        "tscn": "godot",
+        "tsv": "csv",
+        "tsx": "typescript-react",
+        "ttf": "font",
+        "txt": "text",
+        "unity": "unity",
+        "unitypackage": "unity",
+        "usdz": "3d",
+        "vala": "vala",
+        "vert": "shader",
+        "vue": "vue",
+        "wasm": "web-assembly",
+        "wat": "web-assembly",
+        "wav": "audio",
+        "webm": "video",
+        "webmanifest": "json",
+        "webp": "image",
+        "wgsl": "shader",
+        "wma": "audio",
+        "wmv": "video",
+        "woff": "font",
+        "woff2": "font",
+        "xd": "adobe-xd",
+        "xhtml": "html",
+        "xls": "ms-excel",
+        "xlsx": "ms-excel",
+        "xml": "xml",
+        "xsd": "xml",
+        "xsl": "xml",
+        "xz": "zip",
+        "yaml": "yaml",
+        "yml": "yaml",
+        "zig": "zig",
+        "zip": "zip",
+        "zon": "zig",
+        "zsh": "bash",
+        "zst": "zip"
+      },
+      "file_icons": {
+        "3d": {
+          "path": "./icons/dark/3d.svg"
+        },
+        "adobe-ai": {
+          "path": "./icons/dark/adobe-ai.svg"
+        },
+        "adobe-ps": {
+          "path": "./icons/dark/adobe-ps.svg"
+        },
+        "adobe-xd": {
+          "path": "./icons/dark/adobe-xd.svg"
+        },
+        "agents": {
+          "path": "./icons/dark/agents.svg"
+        },
+        "angular": {
+          "path": "./icons/dark/angular.svg"
+        },
+        "ansible": {
+          "path": "./icons/dark/ansible.svg"
+        },
+        "assembly": {
+          "path": "./icons/dark/assembly.svg"
+        },
+        "astro": {
+          "path": "./icons/dark/astro.svg"
+        },
+        "audio": {
+          "path": "./icons/dark/audio.svg"
+        },
+        "babel": {
+          "path": "./icons/dark/babel.svg"
+        },
+        "bash": {
+          "path": "./icons/dark/bash.svg"
+        },
+        "binary": {
+          "path": "./icons/dark/binary.svg"
+        },
+        "biome": {
+          "path": "./icons/dark/biome.svg"
+        },
+        "blender": {
+          "path": "./icons/dark/blender.svg"
+        },
+        "bun": {
+          "path": "./icons/dark/bun.svg"
+        },
+        "c": {
+          "path": "./icons/dark/c.svg"
+        },
+        "c-header": {
+          "path": "./icons/dark/c-header.svg"
+        },
+        "cargo": {
+          "path": "./icons/dark/cargo.svg"
+        },
+        "cargo-lock": {
+          "path": "./icons/dark/cargo-lock.svg"
+        },
+        "certificate": {
+          "path": "./icons/dark/certificate.svg"
+        },
+        "changelog": {
+          "path": "./icons/dark/changelog.svg"
+        },
+        "circle-ci": {
+          "path": "./icons/dark/circle-ci.svg"
+        },
+        "claude": {
+          "path": "./icons/dark/claude.svg"
+        },
+        "clojure": {
+          "path": "./icons/dark/clojure.svg"
+        },
+        "cloudflare": {
+          "path": "./icons/dark/cloudflare.svg"
+        },
+        "cmake": {
+          "path": "./icons/dark/cmake.svg"
+        },
+        "codeowners": {
+          "path": "./icons/dark/codeowners.svg"
+        },
+        "coffeescript": {
+          "path": "./icons/dark/coffeescript.svg"
+        },
+        "config": {
+          "path": "./icons/dark/config.svg"
+        },
+        "copilot": {
+          "path": "./icons/dark/copilot.svg"
+        },
+        "cpp": {
+          "path": "./icons/dark/cpp.svg"
+        },
+        "crystal": {
+          "path": "./icons/dark/crystal.svg"
+        },
+        "csharp": {
+          "path": "./icons/dark/csharp.svg"
+        },
+        "css": {
+          "path": "./icons/dark/css.svg"
+        },
+        "csv": {
+          "path": "./icons/dark/csv.svg"
+        },
+        "cuda": {
+          "path": "./icons/dark/cuda.svg"
+        },
+        "cursor": {
+          "path": "./icons/dark/cursor.svg"
+        },
+        "cypress": {
+          "path": "./icons/dark/cypress.svg"
+        },
+        "dart": {
+          "path": "./icons/dark/dart.svg"
+        },
+        "database": {
+          "path": "./icons/dark/database.svg"
+        },
+        "deno": {
+          "path": "./icons/dark/deno.svg"
+        },
+        "dependabot": {
+          "path": "./icons/dark/dependabot.svg"
+        },
+        "django": {
+          "path": "./icons/dark/django.svg"
+        },
+        "docker": {
+          "path": "./icons/dark/docker.svg"
+        },
+        "docker-compose": {
+          "path": "./icons/dark/docker-compose.svg"
+        },
+        "drizzle-orm": {
+          "path": "./icons/dark/drizzle-orm.svg"
+        },
+        "elixir": {
+          "path": "./icons/dark/elixir.svg"
+        },
+        "elm": {
+          "path": "./icons/dark/elm.svg"
+        },
+        "env": {
+          "path": "./icons/dark/env.svg"
+        },
+        "erlang": {
+          "path": "./icons/dark/erlang.svg"
+        },
+        "esbuild": {
+          "path": "./icons/dark/esbuild.svg"
+        },
+        "eslint": {
+          "path": "./icons/dark/eslint.svg"
+        },
+        "exe": {
+          "path": "./icons/dark/exe.svg"
+        },
+        "figma": {
+          "path": "./icons/dark/figma.svg"
+        },
+        "file": {
+          "path": "./icons/dark/file.svg"
+        },
+        "firebase": {
+          "path": "./icons/dark/firebase.svg"
+        },
+        "flutter": {
+          "path": "./icons/dark/flutter.svg"
+        },
+        "font": {
+          "path": "./icons/dark/font.svg"
+        },
+        "fortran": {
+          "path": "./icons/dark/fortran.svg"
+        },
+        "fsharp": {
+          "path": "./icons/dark/fsharp.svg"
+        },
+        "gatsby": {
+          "path": "./icons/dark/gatsby.svg"
+        },
+        "gemini": {
+          "path": "./icons/dark/gemini.svg"
+        },
+        "git": {
+          "path": "./icons/dark/git.svg"
+        },
+        "gitlab": {
+          "path": "./icons/dark/gitlab.svg"
+        },
+        "gleam": {
+          "path": "./icons/dark/gleam.svg"
+        },
+        "go": {
+          "path": "./icons/dark/go.svg"
+        },
+        "godot": {
+          "path": "./icons/dark/godot.svg"
+        },
+        "gradle": {
+          "path": "./icons/dark/gradle.svg"
+        },
+        "graphql": {
+          "path": "./icons/dark/graphql.svg"
+        },
+        "groovy": {
+          "path": "./icons/dark/groovy.svg"
+        },
+        "haskell": {
+          "path": "./icons/dark/haskell.svg"
+        },
+        "helm": {
+          "path": "./icons/dark/helm.svg"
+        },
+        "html": {
+          "path": "./icons/dark/html.svg"
+        },
+        "http": {
+          "path": "./icons/dark/http.svg"
+        },
+        "husky": {
+          "path": "./icons/dark/husky.svg"
+        },
+        "image": {
+          "path": "./icons/dark/image.svg"
+        },
+        "java": {
+          "path": "./icons/dark/java.svg"
+        },
+        "javascript": {
+          "path": "./icons/dark/javascript.svg"
+        },
+        "javascript-config": {
+          "path": "./icons/dark/javascript-config.svg"
+        },
+        "javascript-react": {
+          "path": "./icons/dark/javascript-react.svg"
+        },
+        "javascript-test": {
+          "path": "./icons/dark/javascript-test.svg"
+        },
+        "jenkins": {
+          "path": "./icons/dark/jenkins.svg"
+        },
+        "jest": {
+          "path": "./icons/dark/jest.svg"
+        },
+        "json": {
+          "path": "./icons/dark/json.svg"
+        },
+        "julia": {
+          "path": "./icons/dark/julia.svg"
+        },
+        "jupyter": {
+          "path": "./icons/dark/jupyter.svg"
+        },
+        "just": {
+          "path": "./icons/dark/just.svg"
+        },
+        "key": {
+          "path": "./icons/dark/key.svg"
+        },
+        "kotlin": {
+          "path": "./icons/dark/kotlin.svg"
+        },
+        "kubernetes": {
+          "path": "./icons/dark/kubernetes.svg"
+        },
+        "laravel": {
+          "path": "./icons/dark/laravel.svg"
+        },
+        "less": {
+          "path": "./icons/dark/less.svg"
+        },
+        "license": {
+          "path": "./icons/dark/license.svg"
+        },
+        "lock": {
+          "path": "./icons/dark/lock.svg"
+        },
+        "log": {
+          "path": "./icons/dark/log.svg"
+        },
+        "lua": {
+          "path": "./icons/dark/lua.svg"
+        },
+        "makefile": {
+          "path": "./icons/dark/makefile.svg"
+        },
+        "markdown": {
+          "path": "./icons/dark/markdown.svg"
+        },
+        "mcp": {
+          "path": "./icons/dark/mcp.svg"
+        },
+        "ms-excel": {
+          "path": "./icons/dark/ms-excel.svg"
+        },
+        "ms-powerpoint": {
+          "path": "./icons/dark/ms-powerpoint.svg"
+        },
+        "ms-word": {
+          "path": "./icons/dark/ms-word.svg"
+        },
+        "nest": {
+          "path": "./icons/dark/nest.svg"
+        },
+        "netlify": {
+          "path": "./icons/dark/netlify.svg"
+        },
+        "next": {
+          "path": "./icons/dark/next.svg"
+        },
+        "nginx": {
+          "path": "./icons/dark/nginx.svg"
+        },
+        "nim": {
+          "path": "./icons/dark/nim.svg"
+        },
+        "nix": {
+          "path": "./icons/dark/nix.svg"
+        },
+        "npm": {
+          "path": "./icons/dark/npm.svg"
+        },
+        "npm-lock": {
+          "path": "./icons/dark/npm-lock.svg"
+        },
+        "nuxt": {
+          "path": "./icons/dark/nuxt.svg"
+        },
+        "nx": {
+          "path": "./icons/dark/nx.svg"
+        },
+        "objective-c": {
+          "path": "./icons/dark/objective-c.svg"
+        },
+        "ocaml": {
+          "path": "./icons/dark/ocaml.svg"
+        },
+        "odin": {
+          "path": "./icons/dark/odin.svg"
+        },
+        "oxc": {
+          "path": "./icons/dark/oxc.svg"
+        },
+        "package-json": {
+          "path": "./icons/dark/package-json.svg"
+        },
+        "pdf": {
+          "path": "./icons/dark/pdf.svg"
+        },
+        "perl": {
+          "path": "./icons/dark/perl.svg"
+        },
+        "php": {
+          "path": "./icons/dark/php.svg"
+        },
+        "playwright": {
+          "path": "./icons/dark/playwright.svg"
+        },
+        "pnpm": {
+          "path": "./icons/dark/pnpm.svg"
+        },
+        "pnpm-lock": {
+          "path": "./icons/dark/pnpm-lock.svg"
+        },
+        "powershell": {
+          "path": "./icons/dark/powershell.svg"
+        },
+        "prettier": {
+          "path": "./icons/dark/prettier.svg"
+        },
+        "prisma": {
+          "path": "./icons/dark/prisma.svg"
+        },
+        "properties": {
+          "path": "./icons/dark/properties.svg"
+        },
+        "proto": {
+          "path": "./icons/dark/proto.svg"
+        },
+        "python": {
+          "path": "./icons/dark/python.svg"
+        },
+        "r": {
+          "path": "./icons/dark/r.svg"
+        },
+        "readme": {
+          "path": "./icons/dark/readme.svg"
+        },
+        "remix": {
+          "path": "./icons/dark/remix.svg"
+        },
+        "renovate": {
+          "path": "./icons/dark/renovate.svg"
+        },
+        "rolldown": {
+          "path": "./icons/dark/rolldown.svg"
+        },
+        "rollup": {
+          "path": "./icons/dark/rollup.svg"
+        },
+        "ruby": {
+          "path": "./icons/dark/ruby.svg"
+        },
+        "rust": {
+          "path": "./icons/dark/rust.svg"
+        },
+        "sass": {
+          "path": "./icons/dark/sass.svg"
+        },
+        "scala": {
+          "path": "./icons/dark/scala.svg"
+        },
+        "shader": {
+          "path": "./icons/dark/shader.svg"
+        },
+        "sketch": {
+          "path": "./icons/dark/sketch.svg"
+        },
+        "solidity": {
+          "path": "./icons/dark/solidity.svg"
+        },
+        "storybook": {
+          "path": "./icons/dark/storybook.svg"
+        },
+        "supabase": {
+          "path": "./icons/dark/supabase.svg"
+        },
+        "svelte": {
+          "path": "./icons/dark/svelte.svg"
+        },
+        "svg": {
+          "path": "./icons/dark/svg.svg"
+        },
+        "swift": {
+          "path": "./icons/dark/swift.svg"
+        },
+        "tailwind": {
+          "path": "./icons/dark/tailwind.svg"
+        },
+        "tauri": {
+          "path": "./icons/dark/tauri.svg"
+        },
+        "terraform": {
+          "path": "./icons/dark/terraform.svg"
+        },
+        "text": {
+          "path": "./icons/dark/text.svg"
+        },
+        "todo": {
+          "path": "./icons/dark/todo.svg"
+        },
+        "toml": {
+          "path": "./icons/dark/toml.svg"
+        },
+        "turbo": {
+          "path": "./icons/dark/turbo.svg"
+        },
+        "typescript": {
+          "path": "./icons/dark/typescript.svg"
+        },
+        "typescript-config": {
+          "path": "./icons/dark/typescript-config.svg"
+        },
+        "typescript-def": {
+          "path": "./icons/dark/typescript-def.svg"
+        },
+        "typescript-react": {
+          "path": "./icons/dark/typescript-react.svg"
+        },
+        "typescript-test": {
+          "path": "./icons/dark/typescript-test.svg"
+        },
+        "unity": {
+          "path": "./icons/dark/unity.svg"
+        },
+        "vala": {
+          "path": "./icons/dark/vala.svg"
+        },
+        "vercel": {
+          "path": "./icons/dark/vercel.svg"
+        },
+        "video": {
+          "path": "./icons/dark/video.svg"
+        },
+        "vite": {
+          "path": "./icons/dark/vite.svg"
+        },
+        "vitest": {
+          "path": "./icons/dark/vitest.svg"
+        },
+        "vue": {
+          "path": "./icons/dark/vue.svg"
+        },
+        "web-assembly": {
+          "path": "./icons/dark/web-assembly.svg"
+        },
+        "webpack": {
+          "path": "./icons/dark/webpack.svg"
+        },
+        "workflow": {
+          "path": "./icons/dark/workflow.svg"
+        },
+        "xml": {
+          "path": "./icons/dark/xml.svg"
+        },
+        "yaml": {
+          "path": "./icons/dark/yaml.svg"
+        },
+        "yarn": {
+          "path": "./icons/dark/yarn.svg"
+        },
+        "yarn-lock": {
+          "path": "./icons/dark/yarn-lock.svg"
+        },
+        "zig": {
+          "path": "./icons/dark/zig.svg"
+        },
+        "zip": {
+          "path": "./icons/dark/zip.svg"
+        },
+        "default": {
+          "path": "./icons/dark/file.svg"
+        }
+      }
+    },
+    {
+      "name": "Hamu Icons Light",
+      "appearance": "light",
+      "directory_icons": {
+        "collapsed": "./icons/light/folder.svg",
+        "expanded": "./icons/light/folder-open.svg"
+      },
+      "file_stems": {
+        ".babelrc": "babel",
+        ".babelrc.cjs": "babel",
+        ".babelrc.js": "babel",
+        ".babelrc.json": "babel",
+        ".babelrc.mjs": "babel",
+        ".bash_aliases": "bash",
+        ".bash_profile": "bash",
+        ".bashrc": "bash",
+        ".clippy.toml": "rust",
+        ".cursorignore": "cursor",
+        ".cursorrules": "cursor",
+        ".dockerignore": "docker",
+        ".editorconfig": "config",
+        ".env": "env",
+        ".env.defaults": "env",
+        ".env.dev": "env",
+        ".env.development": "env",
+        ".env.development.local": "env",
+        ".env.example": "env",
+        ".env.local": "env",
+        ".env.prod": "env",
+        ".env.production": "env",
+        ".env.production.local": "env",
+        ".env.sample": "env",
+        ".env.stage": "env",
+        ".env.staging": "env",
+        ".env.template": "env",
+        ".env.test": "env",
+        ".env.test.local": "env",
+        ".env.testing": "env",
+        ".eslintignore": "eslint",
+        ".eslintrc": "eslint",
+        ".eslintrc.cjs": "eslint",
+        ".eslintrc.cts": "eslint",
+        ".eslintrc.js": "eslint",
+        ".eslintrc.json": "eslint",
+        ".eslintrc.json5": "eslint",
+        ".eslintrc.jsonc": "eslint",
+        ".eslintrc.mjs": "eslint",
+        ".eslintrc.mts": "eslint",
+        ".eslintrc.toml": "eslint",
+        ".eslintrc.ts": "eslint",
+        ".eslintrc.yaml": "eslint",
+        ".eslintrc.yml": "eslint",
+        ".firebaserc": "firebase",
+        ".git": "git",
+        ".git-blame-ignore-revs": "git",
+        ".gitattributes": "git",
+        ".gitconfig": "git",
+        ".gitignore": "git",
+        ".gitkeep": "git",
+        ".gitlab-ci.yaml": "gitlab",
+        ".gitlab-ci.yml": "gitlab",
+        ".gitmodules": "git",
+        ".helmignore": "helm",
+        ".justfile": "just",
+        ".mcp.json": "mcp",
+        ".node-version": "package-json",
+        ".npmignore": "npm",
+        ".npmrc": "npm",
+        ".nuxtignore": "nuxt",
+        ".nuxtrc": "nuxt",
+        ".nvmrc": "package-json",
+        ".nxignore": "nx",
+        ".oxfmtrc": "oxc",
+        ".oxfmtrc.json": "oxc",
+        ".oxfmtrc.jsonc": "oxc",
+        ".oxlintrc": "oxc",
+        ".oxlintrc.json": "oxc",
+        ".oxlintrc.jsonc": "oxc",
+        ".pnpmfile.cjs": "pnpm",
+        ".prettierignore": "prettier",
+        ".prettierrc": "prettier",
+        ".prettierrc.cjs": "prettier",
+        ".prettierrc.cts": "prettier",
+        ".prettierrc.js": "prettier",
+        ".prettierrc.json": "prettier",
+        ".prettierrc.json5": "prettier",
+        ".prettierrc.jsonc": "prettier",
+        ".prettierrc.mjs": "prettier",
+        ".prettierrc.mts": "prettier",
+        ".prettierrc.toml": "prettier",
+        ".prettierrc.ts": "prettier",
+        ".prettierrc.yaml": "prettier",
+        ".prettierrc.yml": "prettier",
+        ".profile": "bash",
+        ".renovaterc": "renovate",
+        ".renovaterc.json": "renovate",
+        ".rustfmt.toml": "rust",
+        ".vercelignore": "vercel",
+        ".yarnrc": "yarn",
+        ".yarnrc.yml": "yarn",
+        ".zprofile": "bash",
+        ".zshenv": "bash",
+        ".zshrc": "bash",
+        "AGENT.md": "agents",
+        "AGENTS.md": "agents",
+        "Agent.md": "agents",
+        "Agents.md": "agents",
+        "CARGO.lock": "cargo-lock",
+        "CARGO.toml": "cargo",
+        "CHANGELOG": "changelog",
+        "CHANGELOG.adoc": "changelog",
+        "CHANGELOG.markdown": "changelog",
+        "CHANGELOG.md": "changelog",
+        "CHANGELOG.rst": "changelog",
+        "CHANGELOG.txt": "changelog",
+        "CHANGES": "changelog",
+        "CHANGES.adoc": "changelog",
+        "CHANGES.markdown": "changelog",
+        "CHANGES.md": "changelog",
+        "CHANGES.rst": "changelog",
+        "CHANGES.txt": "changelog",
+        "CHART.lock": "helm",
+        "CHART.yaml": "helm",
+        "CLAUDE.local.md": "claude",
+        "CLAUDE.md": "claude",
+        "CMAKELISTS.txt": "cmake",
+        "CMakeLists.txt": "cmake",
+        "CODEOWNERS": "codeowners",
+        "CONTAINERFILE": "docker",
+        "COPYING": "license",
+        "Cargo.lock": "cargo-lock",
+        "Cargo.toml": "cargo",
+        "Changelog": "changelog",
+        "Changelog.adoc": "changelog",
+        "Changelog.markdown": "changelog",
+        "Changelog.md": "changelog",
+        "Changelog.rst": "changelog",
+        "Changelog.txt": "changelog",
+        "Changes": "changelog",
+        "Changes.adoc": "changelog",
+        "Changes.markdown": "changelog",
+        "Changes.md": "changelog",
+        "Changes.rst": "changelog",
+        "Changes.txt": "changelog",
+        "Chart.lock": "helm",
+        "Chart.yaml": "helm",
+        "Claude.local.md": "claude",
+        "Claude.md": "claude",
+        "Cmakelists.txt": "cmake",
+        "Codeowners": "codeowners",
+        "Containerfile": "docker",
+        "Copying": "license",
+        "DOCKERFILE": "docker",
+        "Dockerfile": "docker",
+        "GEMFILE": "ruby",
+        "GEMFILE.lock": "ruby",
+        "GEMINI.md": "gemini",
+        "GNUMAKEFILE": "makefile",
+        "GNUmakefile": "makefile",
+        "Gemfile": "ruby",
+        "Gemfile.lock": "ruby",
+        "Gemini.md": "gemini",
+        "Gnumakefile": "makefile",
+        "HISTORY": "changelog",
+        "HISTORY.adoc": "changelog",
+        "HISTORY.markdown": "changelog",
+        "HISTORY.md": "changelog",
+        "HISTORY.rst": "changelog",
+        "HISTORY.txt": "changelog",
+        "History": "changelog",
+        "History.adoc": "changelog",
+        "History.markdown": "changelog",
+        "History.md": "changelog",
+        "History.rst": "changelog",
+        "History.txt": "changelog",
+        "JENKINSFILE": "jenkins",
+        "Jenkinsfile": "jenkins",
+        "LICENCE": "license",
+        "LICENCE-APACHE": "license",
+        "LICENCE-BSD": "license",
+        "LICENCE-CC0": "license",
+        "LICENCE-GPL": "license",
+        "LICENCE-ISC": "license",
+        "LICENCE-MIT": "license",
+        "LICENCE-UNLICENSE": "license",
+        "LICENCE.adoc": "license",
+        "LICENCE.markdown": "license",
+        "LICENCE.md": "license",
+        "LICENCE.rst": "license",
+        "LICENCE.txt": "license",
+        "LICENSE": "license",
+        "LICENSE-APACHE": "license",
+        "LICENSE-BSD": "license",
+        "LICENSE-CC0": "license",
+        "LICENSE-GPL": "license",
+        "LICENSE-ISC": "license",
+        "LICENSE-MIT": "license",
+        "LICENSE-UNLICENSE": "license",
+        "LICENSE.adoc": "license",
+        "LICENSE.markdown": "license",
+        "LICENSE.md": "license",
+        "LICENSE.rst": "license",
+        "LICENSE.txt": "license",
+        "Licence": "license",
+        "Licence-apache": "license",
+        "Licence-bsd": "license",
+        "Licence-cc0": "license",
+        "Licence-gpl": "license",
+        "Licence-isc": "license",
+        "Licence-mit": "license",
+        "Licence-unlicense": "license",
+        "Licence.adoc": "license",
+        "Licence.markdown": "license",
+        "Licence.md": "license",
+        "Licence.rst": "license",
+        "Licence.txt": "license",
+        "License": "license",
+        "License-apache": "license",
+        "License-bsd": "license",
+        "License-cc0": "license",
+        "License-gpl": "license",
+        "License-isc": "license",
+        "License-mit": "license",
+        "License-unlicense": "license",
+        "License.adoc": "license",
+        "License.markdown": "license",
+        "License.md": "license",
+        "License.rst": "license",
+        "License.txt": "license",
+        "MAKEFILE": "makefile",
+        "Makefile": "makefile",
+        "PIPFILE": "python",
+        "PODFILE": "ruby",
+        "Pipfile": "python",
+        "Podfile": "ruby",
+        "RAKEFILE": "ruby",
+        "README": "readme",
+        "README.adoc": "readme",
+        "README.markdown": "readme",
+        "README.md": "readme",
+        "README.rst": "readme",
+        "README.txt": "readme",
+        "Rakefile": "ruby",
+        "Readme": "readme",
+        "Readme.adoc": "readme",
+        "Readme.markdown": "readme",
+        "Readme.md": "readme",
+        "Readme.rst": "readme",
+        "Readme.txt": "readme",
+        "SKILL.md": "agents",
+        "Skill.md": "agents",
+        "TODO": "todo",
+        "TODO.adoc": "todo",
+        "TODO.markdown": "todo",
+        "TODO.md": "todo",
+        "TODO.rst": "todo",
+        "TODO.txt": "todo",
+        "Todo": "todo",
+        "Todo.adoc": "todo",
+        "Todo.markdown": "todo",
+        "Todo.md": "todo",
+        "Todo.rst": "todo",
+        "Todo.txt": "todo",
+        "agent.md": "agents",
+        "agents.md": "agents",
+        "angular.json": "angular",
+        "ansible.cfg": "ansible",
+        "artisan": "laravel",
+        "astro.config.cjs": "astro",
+        "astro.config.cts": "astro",
+        "astro.config.js": "astro",
+        "astro.config.mjs": "astro",
+        "astro.config.mts": "astro",
+        "astro.config.ts": "astro",
+        "babel.config.cjs": "babel",
+        "babel.config.cts": "babel",
+        "babel.config.js": "babel",
+        "babel.config.json": "babel",
+        "babel.config.mjs": "babel",
+        "babel.config.mts": "babel",
+        "babel.config.ts": "babel",
+        "biome.json": "biome",
+        "biome.jsonc": "biome",
+        "bun.lock": "bun",
+        "bun.lockb": "bun",
+        "bunfig.toml": "bun",
+        "cargo.lock": "cargo-lock",
+        "cargo.toml": "cargo",
+        "changelog": "changelog",
+        "changelog.adoc": "changelog",
+        "changelog.markdown": "changelog",
+        "changelog.md": "changelog",
+        "changelog.rst": "changelog",
+        "changelog.txt": "changelog",
+        "changes": "changelog",
+        "changes.adoc": "changelog",
+        "changes.markdown": "changelog",
+        "changes.md": "changelog",
+        "changes.rst": "changelog",
+        "changes.txt": "changelog",
+        "chart.lock": "helm",
+        "chart.yaml": "helm",
+        "claude.local.md": "claude",
+        "claude.md": "claude",
+        "clippy.toml": "rust",
+        "cmakelists.txt": "cmake",
+        "codeowners": "codeowners",
+        "compose.yaml": "docker-compose",
+        "compose.yml": "docker-compose",
+        "composer.json": "php",
+        "containerfile": "docker",
+        "copilot-instructions.md": "copilot",
+        "copying": "license",
+        "cypress.config.cjs": "cypress",
+        "cypress.config.cts": "cypress",
+        "cypress.config.js": "cypress",
+        "cypress.config.mjs": "cypress",
+        "cypress.config.mts": "cypress",
+        "cypress.config.ts": "cypress",
+        "cypress.json": "cypress",
+        "deno.json": "deno",
+        "deno.jsonc": "deno",
+        "deno.lock": "deno",
+        "dependabot.yaml": "dependabot",
+        "dependabot.yml": "dependabot",
+        "docker-compose.yaml": "docker-compose",
+        "docker-compose.yml": "docker-compose",
+        "dockerfile": "docker",
+        "drizzle.config.cjs": "drizzle-orm",
+        "drizzle.config.cts": "drizzle-orm",
+        "drizzle.config.js": "drizzle-orm",
+        "drizzle.config.json": "drizzle-orm",
+        "drizzle.config.mjs": "drizzle-orm",
+        "drizzle.config.mts": "drizzle-orm",
+        "drizzle.config.ts": "drizzle-orm",
+        "esbuild.config.cjs": "esbuild",
+        "esbuild.config.cts": "esbuild",
+        "esbuild.config.js": "esbuild",
+        "esbuild.config.mjs": "esbuild",
+        "esbuild.config.mts": "esbuild",
+        "esbuild.config.ts": "esbuild",
+        "eslint.config.cjs": "eslint",
+        "eslint.config.cts": "eslint",
+        "eslint.config.js": "eslint",
+        "eslint.config.mjs": "eslint",
+        "eslint.config.mts": "eslint",
+        "eslint.config.ts": "eslint",
+        "firebase.json": "firebase",
+        "firestore.rules": "firebase",
+        "gatsby-browser.cjs": "gatsby",
+        "gatsby-browser.cts": "gatsby",
+        "gatsby-browser.js": "gatsby",
+        "gatsby-browser.jsx": "gatsby",
+        "gatsby-browser.mjs": "gatsby",
+        "gatsby-browser.mts": "gatsby",
+        "gatsby-browser.ts": "gatsby",
+        "gatsby-browser.tsx": "gatsby",
+        "gatsby-config.cjs": "gatsby",
+        "gatsby-config.cts": "gatsby",
+        "gatsby-config.js": "gatsby",
+        "gatsby-config.jsx": "gatsby",
+        "gatsby-config.mjs": "gatsby",
+        "gatsby-config.mts": "gatsby",
+        "gatsby-config.ts": "gatsby",
+        "gatsby-config.tsx": "gatsby",
+        "gatsby-node.cjs": "gatsby",
+        "gatsby-node.cts": "gatsby",
+        "gatsby-node.js": "gatsby",
+        "gatsby-node.jsx": "gatsby",
+        "gatsby-node.mjs": "gatsby",
+        "gatsby-node.mts": "gatsby",
+        "gatsby-node.ts": "gatsby",
+        "gatsby-node.tsx": "gatsby",
+        "gatsby-ssr.cjs": "gatsby",
+        "gatsby-ssr.cts": "gatsby",
+        "gatsby-ssr.js": "gatsby",
+        "gatsby-ssr.jsx": "gatsby",
+        "gatsby-ssr.mjs": "gatsby",
+        "gatsby-ssr.mts": "gatsby",
+        "gatsby-ssr.ts": "gatsby",
+        "gatsby-ssr.tsx": "gatsby",
+        "gemfile": "ruby",
+        "gemfile.lock": "ruby",
+        "gemini.md": "gemini",
+        "gnumakefile": "makefile",
+        "go.mod": "go",
+        "go.sum": "go",
+        "go.work": "go",
+        "go.work.sum": "go",
+        "gradle.properties": "gradle",
+        "gradlew": "gradle",
+        "gradlew.bat": "gradle",
+        "helmfile.yaml": "helm",
+        "history": "changelog",
+        "history.adoc": "changelog",
+        "history.markdown": "changelog",
+        "history.md": "changelog",
+        "history.rst": "changelog",
+        "history.txt": "changelog",
+        "jenkinsfile": "jenkins",
+        "jest.config.cjs": "jest",
+        "jest.config.cts": "jest",
+        "jest.config.js": "jest",
+        "jest.config.json": "jest",
+        "jest.config.mjs": "jest",
+        "jest.config.mts": "jest",
+        "jest.config.ts": "jest",
+        "jest.setup.cjs": "jest",
+        "jest.setup.cts": "jest",
+        "jest.setup.js": "jest",
+        "jest.setup.mjs": "jest",
+        "jest.setup.mts": "jest",
+        "jest.setup.ts": "jest",
+        "jsconfig.json": "javascript-config",
+        "justfile": "just",
+        "kustomization.yaml": "kubernetes",
+        "kustomization.yml": "kubernetes",
+        "licence": "license",
+        "licence-apache": "license",
+        "licence-bsd": "license",
+        "licence-cc0": "license",
+        "licence-gpl": "license",
+        "licence-isc": "license",
+        "licence-mit": "license",
+        "licence-unlicense": "license",
+        "licence.adoc": "license",
+        "licence.markdown": "license",
+        "licence.md": "license",
+        "licence.rst": "license",
+        "licence.txt": "license",
+        "license": "license",
+        "license-apache": "license",
+        "license-bsd": "license",
+        "license-cc0": "license",
+        "license-gpl": "license",
+        "license-isc": "license",
+        "license-mit": "license",
+        "license-unlicense": "license",
+        "license.adoc": "license",
+        "license.markdown": "license",
+        "license.md": "license",
+        "license.rst": "license",
+        "license.txt": "license",
+        "llms.txt": "agents",
+        "makefile": "makefile",
+        "manage.py": "django",
+        "mcp.json": "mcp",
+        "mcp_config.json": "mcp",
+        "nest-cli.json": "nest",
+        "netlify.toml": "netlify",
+        "next-env.d.ts": "next",
+        "next.config.cjs": "next",
+        "next.config.cts": "next",
+        "next.config.js": "next",
+        "next.config.mjs": "next",
+        "next.config.mts": "next",
+        "next.config.ts": "next",
+        "nginx.conf": "nginx",
+        "npm-shrinkwrap.json": "npm-lock",
+        "nuxt.config.cjs": "nuxt",
+        "nuxt.config.cts": "nuxt",
+        "nuxt.config.js": "nuxt",
+        "nuxt.config.mjs": "nuxt",
+        "nuxt.config.mts": "nuxt",
+        "nuxt.config.ts": "nuxt",
+        "nx.json": "nx",
+        "oxfmt.config.cjs": "oxc",
+        "oxfmt.config.cts": "oxc",
+        "oxfmt.config.js": "oxc",
+        "oxfmt.config.mjs": "oxc",
+        "oxfmt.config.mts": "oxc",
+        "oxfmt.config.ts": "oxc",
+        "oxlint.config.cjs": "oxc",
+        "oxlint.config.cts": "oxc",
+        "oxlint.config.js": "oxc",
+        "oxlint.config.mjs": "oxc",
+        "oxlint.config.mts": "oxc",
+        "oxlint.config.ts": "oxc",
+        "package-lock.json": "npm-lock",
+        "package.json": "package-json",
+        "pipfile": "python",
+        "playbook.yaml": "ansible",
+        "playbook.yml": "ansible",
+        "playwright.config.cjs": "playwright",
+        "playwright.config.cts": "playwright",
+        "playwright.config.js": "playwright",
+        "playwright.config.mjs": "playwright",
+        "playwright.config.mts": "playwright",
+        "playwright.config.ts": "playwright",
+        "pnpm-lock.yaml": "pnpm-lock",
+        "pnpm-workspace.yaml": "pnpm",
+        "podfile": "ruby",
+        "prettier.config.cjs": "prettier",
+        "prettier.config.cts": "prettier",
+        "prettier.config.js": "prettier",
+        "prettier.config.mjs": "prettier",
+        "prettier.config.mts": "prettier",
+        "prettier.config.ts": "prettier",
+        "pubspec.lock": "flutter",
+        "pubspec.yaml": "flutter",
+        "pyproject.toml": "python",
+        "rakefile": "ruby",
+        "readme": "readme",
+        "readme.adoc": "readme",
+        "readme.markdown": "readme",
+        "readme.md": "readme",
+        "readme.rst": "readme",
+        "readme.txt": "readme",
+        "remix.config.cjs": "remix",
+        "remix.config.cts": "remix",
+        "remix.config.js": "remix",
+        "remix.config.mjs": "remix",
+        "remix.config.mts": "remix",
+        "remix.config.ts": "remix",
+        "renovate.json": "renovate",
+        "renovate.json5": "renovate",
+        "requirements.txt": "python",
+        "rolldown.config.cjs": "rolldown",
+        "rolldown.config.cts": "rolldown",
+        "rolldown.config.js": "rolldown",
+        "rolldown.config.json": "rolldown",
+        "rolldown.config.mjs": "rolldown",
+        "rolldown.config.mts": "rolldown",
+        "rolldown.config.ts": "rolldown",
+        "rollup.config.cjs": "rollup",
+        "rollup.config.cts": "rollup",
+        "rollup.config.js": "rollup",
+        "rollup.config.mjs": "rollup",
+        "rollup.config.mts": "rollup",
+        "rollup.config.ts": "rollup",
+        "rust-toolchain": "rust",
+        "rust-toolchain.toml": "rust",
+        "rustfmt.toml": "rust",
+        "skaffold.yaml": "kubernetes",
+        "skill.md": "agents",
+        "svelte.config.cjs": "svelte",
+        "svelte.config.cts": "svelte",
+        "svelte.config.js": "svelte",
+        "svelte.config.mjs": "svelte",
+        "svelte.config.mts": "svelte",
+        "svelte.config.ts": "svelte",
+        "tailwind.config.cjs": "tailwind",
+        "tailwind.config.cts": "tailwind",
+        "tailwind.config.js": "tailwind",
+        "tailwind.config.mjs": "tailwind",
+        "tailwind.config.mts": "tailwind",
+        "tailwind.config.ts": "tailwind",
+        "tauri.android.conf.json": "tauri",
+        "tauri.conf.json": "tauri",
+        "tauri.conf.json5": "tauri",
+        "tauri.ios.conf.json": "tauri",
+        "tauri.linux.conf.json": "tauri",
+        "tauri.macos.conf.json": "tauri",
+        "tauri.windows.conf.json": "tauri",
+        "todo": "todo",
+        "todo.adoc": "todo",
+        "todo.markdown": "todo",
+        "todo.md": "todo",
+        "todo.rst": "todo",
+        "todo.txt": "todo",
+        "tsconfig.app.json": "typescript-config",
+        "tsconfig.base.json": "typescript-config",
+        "tsconfig.build.json": "typescript-config",
+        "tsconfig.eslint.json": "typescript-config",
+        "tsconfig.json": "typescript-config",
+        "tsconfig.lib.json": "typescript-config",
+        "tsconfig.node.json": "typescript-config",
+        "tsconfig.spec.json": "typescript-config",
+        "tsconfig.test.json": "typescript-config",
+        "tsconfig.web.json": "typescript-config",
+        "tsconfig.worker.json": "typescript-config",
+        "tsdown.config.cjs": "rolldown",
+        "tsdown.config.cts": "rolldown",
+        "tsdown.config.js": "rolldown",
+        "tsdown.config.json": "rolldown",
+        "tsdown.config.mjs": "rolldown",
+        "tsdown.config.mts": "rolldown",
+        "tsdown.config.ts": "rolldown",
+        "turbo.json": "turbo",
+        "turbo.jsonc": "turbo",
+        "vercel.json": "vercel",
+        "vite.config.cjs": "vite",
+        "vite.config.cts": "vite",
+        "vite.config.js": "vite",
+        "vite.config.mjs": "vite",
+        "vite.config.mts": "vite",
+        "vite.config.ts": "vite",
+        "vitest.config.cjs": "vitest",
+        "vitest.config.cts": "vitest",
+        "vitest.config.js": "vitest",
+        "vitest.config.mjs": "vitest",
+        "vitest.config.mts": "vitest",
+        "vitest.config.ts": "vitest",
+        "vitest.workspace.cjs": "vitest",
+        "vitest.workspace.cts": "vitest",
+        "vitest.workspace.js": "vitest",
+        "vitest.workspace.json": "vitest",
+        "vitest.workspace.mjs": "vitest",
+        "vitest.workspace.mts": "vitest",
+        "vitest.workspace.ts": "vitest",
+        "vue.config.cjs": "vue",
+        "vue.config.cts": "vue",
+        "vue.config.js": "vue",
+        "vue.config.mjs": "vue",
+        "vue.config.mts": "vue",
+        "vue.config.ts": "vue",
+        "webpack.config.cjs": "webpack",
+        "webpack.config.cts": "webpack",
+        "webpack.config.js": "webpack",
+        "webpack.config.mjs": "webpack",
+        "webpack.config.mts": "webpack",
+        "webpack.config.ts": "webpack",
+        "wrangler.json": "cloudflare",
+        "wrangler.jsonc": "cloudflare",
+        "wrangler.toml": "cloudflare",
+        "yarn.lock": "yarn-lock"
+      },
+      "file_suffixes": {
+        "3MF": "3d",
+        "3mf": "3d",
+        "7Z": "zip",
+        "7z": "zip",
+        "A": "binary",
+        "AAC": "audio",
+        "ACCDB": "database",
+        "ADOC": "text",
+        "AI": "adobe-ai",
+        "APK": "exe",
+        "APP": "exe",
+        "APPIMAGE": "exe",
+        "ASM": "assembly",
+        "ASTRO": "astro",
+        "AVI": "video",
+        "AVIF": "image",
+        "BASH": "bash",
+        "BAT": "powershell",
+        "BIN": "binary",
+        "BLEND": "blender",
+        "BMP": "image",
+        "BZ2": "zip",
+        "C": "c",
+        "CABAL": "haskell",
+        "CC": "cpp",
+        "CER": "certificate",
+        "CFG": "config",
+        "CJS": "javascript",
+        "CJSX": "javascript-react",
+        "CLASS": "java",
+        "CLJ": "clojure",
+        "CLJC": "clojure",
+        "CLJS": "clojure",
+        "CMAKE": "cmake",
+        "CMD": "powershell",
+        "COFFEE": "coffeescript",
+        "CONF": "config",
+        "CONFIG": "config",
+        "CPP": "cpp",
+        "CR": "crystal",
+        "CRT": "certificate",
+        "CS": "csharp",
+        "CSPROJ": "csharp",
+        "CSS": "css",
+        "CSV": "csv",
+        "CSX": "csharp",
+        "CTS": "typescript",
+        "CTSX": "typescript-react",
+        "CU": "cuda",
+        "CXX": "cpp",
+        "DART": "dart",
+        "DAT": "binary",
+        "DB": "database",
+        "DEB": "exe",
+        "DESKTOP": "config",
+        "DIFF": "git",
+        "DLL": "binary",
+        "DMG": "exe",
+        "DOC": "ms-word",
+        "DOCKERFILE": "docker",
+        "DOCX": "ms-word",
+        "DYLIB": "binary",
+        "EDN": "clojure",
+        "EEX": "elixir",
+        "ELM": "elm",
+        "ENV": "env",
+        "ERB": "ruby",
+        "ERL": "erlang",
+        "EX": "elixir",
+        "EXE": "exe",
+        "EXS": "elixir",
+        "F03": "fortran",
+        "F08": "fortran",
+        "F90": "fortran",
+        "F95": "fortran",
+        "FBX": "3d",
+        "FIG": "figma",
+        "FISH": "bash",
+        "FLAC": "audio",
+        "FRAG": "shader",
+        "FS": "fsharp",
+        "FSI": "fsharp",
+        "FSPROJ": "fsharp",
+        "FSX": "fsharp",
+        "GD": "godot",
+        "GEMSPEC": "ruby",
+        "GEOJSON": "json",
+        "GIF": "image",
+        "GLB": "3d",
+        "GLEAM": "gleam",
+        "GLSL": "shader",
+        "GLTF": "3d",
+        "GO": "go",
+        "GODOT": "godot",
+        "GQL": "graphql",
+        "GRADLE": "gradle",
+        "GRAPHQL": "graphql",
+        "GRAPHQLS": "graphql",
+        "GROOVY": "groovy",
+        "GZ": "zip",
+        "H": "c-header",
+        "HANDLEBARS": "html",
+        "HBS": "html",
+        "HCL": "terraform",
+        "HEEX": "elixir",
+        "HEIC": "image",
+        "HEIF": "image",
+        "HH": "c-header",
+        "HLSL": "shader",
+        "HPP": "c-header",
+        "HRL": "erlang",
+        "HS": "haskell",
+        "HTM": "html",
+        "HTML": "html",
+        "HTTP": "http",
+        "HURL": "http",
+        "HXX": "c-header",
+        "ICO": "image",
+        "INI": "config",
+        "IPYNB": "jupyter",
+        "JAR": "java",
+        "JAVA": "java",
+        "JKS": "key",
+        "JL": "julia",
+        "JP2": "image",
+        "JPEG": "image",
+        "JPG": "image",
+        "JS": "javascript",
+        "JSON": "json",
+        "JSON5": "json",
+        "JSONC": "json",
+        "JSONL": "json",
+        "JSX": "javascript-react",
+        "JUST": "just",
+        "JXL": "image",
+        "KEY": "key",
+        "KT": "kotlin",
+        "KTS": "kotlin",
+        "LESS": "less",
+        "LHS": "haskell",
+        "LOCK": "lock",
+        "LOG": "log",
+        "LUA": "lua",
+        "LUAU": "lua",
+        "M": "objective-c",
+        "M4A": "audio",
+        "M4V": "video",
+        "MAP": "json",
+        "MARKDOWN": "markdown",
+        "MD": "markdown",
+        "MDB": "database",
+        "MDC": "cursor",
+        "MDX": "markdown",
+        "METAL": "shader",
+        "MJS": "javascript",
+        "MJSX": "javascript-react",
+        "MK": "makefile",
+        "MKV": "video",
+        "ML": "ocaml",
+        "MLI": "ocaml",
+        "MM": "objective-c",
+        "MOV": "video",
+        "MP3": "audio",
+        "MP4": "video",
+        "MSI": "exe",
+        "MTS": "typescript",
+        "MTSX": "typescript-react",
+        "NDJSON": "json",
+        "NIM": "nim",
+        "NIMBLE": "nim",
+        "NIMS": "nim",
+        "NIX": "nix",
+        "NU": "bash",
+        "O": "binary",
+        "OBJ": "3d",
+        "ODIN": "odin",
+        "ODP": "ms-powerpoint",
+        "ODS": "ms-excel",
+        "ODT": "ms-word",
+        "OGG": "audio",
+        "OPUS": "audio",
+        "ORG": "text",
+        "OTF": "font",
+        "P12": "key",
+        "PATCH": "git",
+        "PCSS": "css",
+        "PDF": "pdf",
+        "PEM": "key",
+        "PHP": "php",
+        "PL": "perl",
+        "PLIST": "xml",
+        "PM": "perl",
+        "PNG": "image",
+        "POSTCSS": "css",
+        "PPT": "ms-powerpoint",
+        "PPTX": "ms-powerpoint",
+        "PREFAB": "unity",
+        "PRISMA": "prisma",
+        "PROPERTIES": "properties",
+        "PROTO": "proto",
+        "PS1": "powershell",
+        "PSD": "adobe-ps",
+        "PSD1": "powershell",
+        "PSM1": "powershell",
+        "PUB": "key",
+        "PY": "python",
+        "PYI": "python",
+        "PYW": "python",
+        "QOI": "image",
+        "R": "r",
+        "RAR": "zip",
+        "RB": "ruby",
+        "REST": "http",
+        "RMD": "r",
+        "RPM": "exe",
+        "RS": "rust",
+        "RST": "text",
+        "RTF": "text",
+        "S": "assembly",
+        "SASS": "sass",
+        "SBT": "scala",
+        "SC": "scala",
+        "SCALA": "scala",
+        "SCSS": "sass",
+        "SERVICE": "config",
+        "SH": "bash",
+        "SKETCH": "sketch",
+        "SLN": "csharp",
+        "SLNX": "csharp",
+        "SNAP": "text",
+        "SO": "binary",
+        "SOL": "solidity",
+        "SQL": "database",
+        "SQLITE": "database",
+        "SQLITE3": "database",
+        "STEP": "3d",
+        "STL": "3d",
+        "SVELTE": "svelte",
+        "SVG": "svg",
+        "SWIFT": "swift",
+        "TAR": "zip",
+        "TEX": "text",
+        "TF": "terraform",
+        "TFVARS": "terraform",
+        "TGZ": "zip",
+        "TIFF": "image",
+        "TOML": "toml",
+        "TRES": "godot",
+        "TS": "typescript",
+        "TSCN": "godot",
+        "TSV": "csv",
+        "TSX": "typescript-react",
+        "TTF": "font",
+        "TXT": "text",
+        "UNITY": "unity",
+        "UNITYPACKAGE": "unity",
+        "USDZ": "3d",
+        "VALA": "vala",
+        "VERT": "shader",
+        "VUE": "vue",
+        "WASM": "web-assembly",
+        "WAT": "web-assembly",
+        "WAV": "audio",
+        "WEBM": "video",
+        "WEBMANIFEST": "json",
+        "WEBP": "image",
+        "WGSL": "shader",
+        "WMA": "audio",
+        "WMV": "video",
+        "WOFF": "font",
+        "WOFF2": "font",
+        "XD": "adobe-xd",
+        "XHTML": "html",
+        "XLS": "ms-excel",
+        "XLSX": "ms-excel",
+        "XML": "xml",
+        "XSD": "xml",
+        "XSL": "xml",
+        "XZ": "zip",
+        "YAML": "yaml",
+        "YML": "yaml",
+        "ZIG": "zig",
+        "ZIP": "zip",
+        "ZON": "zig",
+        "ZSH": "bash",
+        "ZST": "zip",
+        "a": "binary",
+        "aac": "audio",
+        "accdb": "database",
+        "adoc": "text",
+        "ai": "adobe-ai",
+        "apk": "exe",
+        "app": "exe",
+        "appimage": "exe",
+        "asm": "assembly",
+        "astro": "astro",
+        "avi": "video",
+        "avif": "image",
+        "bash": "bash",
+        "bat": "powershell",
+        "bin": "binary",
+        "blade.php": "laravel",
+        "blend": "blender",
+        "bmp": "image",
+        "bz2": "zip",
+        "c": "c",
+        "cabal": "haskell",
+        "cc": "cpp",
+        "cer": "certificate",
+        "cfg": "config",
+        "cjs": "javascript",
+        "cjsx": "javascript-react",
+        "class": "java",
+        "clj": "clojure",
+        "cljc": "clojure",
+        "cljs": "clojure",
+        "cmake": "cmake",
+        "cmd": "powershell",
+        "coffee": "coffeescript",
+        "conf": "config",
+        "config": "config",
+        "config.cjs": "javascript-config",
+        "config.cts": "typescript-config",
+        "config.js": "javascript-config",
+        "config.mjs": "javascript-config",
+        "config.mts": "typescript-config",
+        "config.ts": "typescript-config",
+        "cpp": "cpp",
+        "cr": "crystal",
+        "crt": "certificate",
+        "cs": "csharp",
+        "csproj": "csharp",
+        "css": "css",
+        "csv": "csv",
+        "csx": "csharp",
+        "cts": "typescript",
+        "ctsx": "typescript-react",
+        "cu": "cuda",
+        "cxx": "cpp",
+        "cy.js": "cypress",
+        "cy.jsx": "cypress",
+        "cy.ts": "cypress",
+        "cy.tsx": "cypress",
+        "d.cts": "typescript-def",
+        "d.mts": "typescript-def",
+        "d.ts": "typescript-def",
+        "dart": "dart",
+        "dat": "binary",
+        "db": "database",
+        "deb": "exe",
+        "desktop": "config",
+        "diff": "git",
+        "dll": "binary",
+        "dmg": "exe",
+        "doc": "ms-word",
+        "dockerfile": "docker",
+        "docx": "ms-word",
+        "dylib": "binary",
+        "edn": "clojure",
+        "eex": "elixir",
+        "elm": "elm",
+        "env": "env",
+        "erb": "ruby",
+        "erl": "erlang",
+        "ex": "elixir",
+        "exe": "exe",
+        "exs": "elixir",
+        "f03": "fortran",
+        "f08": "fortran",
+        "f90": "fortran",
+        "f95": "fortran",
+        "fbx": "3d",
+        "fig": "figma",
+        "fish": "bash",
+        "flac": "audio",
+        "frag": "shader",
+        "fs": "fsharp",
+        "fsi": "fsharp",
+        "fsproj": "fsharp",
+        "fsx": "fsharp",
+        "gd": "godot",
+        "gemspec": "ruby",
+        "geojson": "json",
+        "gif": "image",
+        "glb": "3d",
+        "gleam": "gleam",
+        "glsl": "shader",
+        "gltf": "3d",
+        "go": "go",
+        "godot": "godot",
+        "gql": "graphql",
+        "gradle": "gradle",
+        "gradle.kts": "gradle",
+        "graphql": "graphql",
+        "graphqls": "graphql",
+        "groovy": "groovy",
+        "gz": "zip",
+        "h": "c-header",
+        "handlebars": "html",
+        "hbs": "html",
+        "hcl": "terraform",
+        "heex": "elixir",
+        "heic": "image",
+        "heif": "image",
+        "hh": "c-header",
+        "hlsl": "shader",
+        "hpp": "c-header",
+        "hrl": "erlang",
+        "hs": "haskell",
+        "htm": "html",
+        "html": "html",
+        "http": "http",
+        "hurl": "http",
+        "hxx": "c-header",
+        "ico": "image",
+        "ini": "config",
+        "ipynb": "jupyter",
+        "jar": "java",
+        "java": "java",
+        "jks": "key",
+        "jl": "julia",
+        "jp2": "image",
+        "jpeg": "image",
+        "jpg": "image",
+        "js": "javascript",
+        "json": "json",
+        "json5": "json",
+        "jsonc": "json",
+        "jsonl": "json",
+        "jsx": "javascript-react",
+        "just": "just",
+        "jxl": "image",
+        "key": "key",
+        "kt": "kotlin",
+        "kts": "kotlin",
+        "less": "less",
+        "lhs": "haskell",
+        "lock": "lock",
+        "log": "log",
+        "lua": "lua",
+        "luau": "lua",
+        "m": "objective-c",
+        "m4a": "audio",
+        "m4v": "video",
+        "map": "json",
+        "markdown": "markdown",
+        "md": "markdown",
+        "mdb": "database",
+        "mdc": "cursor",
+        "mdx": "markdown",
+        "metal": "shader",
+        "mjs": "javascript",
+        "mjsx": "javascript-react",
+        "mk": "makefile",
+        "mkv": "video",
+        "ml": "ocaml",
+        "mli": "ocaml",
+        "mm": "objective-c",
+        "mov": "video",
+        "mp3": "audio",
+        "mp4": "video",
+        "msi": "exe",
+        "mts": "typescript",
+        "mtsx": "typescript-react",
+        "ndjson": "json",
+        "nim": "nim",
+        "nimble": "nim",
+        "nims": "nim",
+        "nix": "nix",
+        "nu": "bash",
+        "o": "binary",
+        "obj": "3d",
+        "odin": "odin",
+        "odp": "ms-powerpoint",
+        "ods": "ms-excel",
+        "odt": "ms-word",
+        "ogg": "audio",
+        "opus": "audio",
+        "org": "text",
+        "otf": "font",
+        "p12": "key",
+        "patch": "git",
+        "pcss": "css",
+        "pdf": "pdf",
+        "pem": "key",
+        "php": "php",
+        "pl": "perl",
+        "plist": "xml",
+        "pm": "perl",
+        "png": "image",
+        "postcss": "css",
+        "ppt": "ms-powerpoint",
+        "pptx": "ms-powerpoint",
+        "prefab": "unity",
+        "prisma": "prisma",
+        "properties": "properties",
+        "proto": "proto",
+        "ps1": "powershell",
+        "psd": "adobe-ps",
+        "psd1": "powershell",
+        "psm1": "powershell",
+        "pub": "key",
+        "py": "python",
+        "pyi": "python",
+        "pyw": "python",
+        "qoi": "image",
+        "r": "r",
+        "rar": "zip",
+        "rb": "ruby",
+        "rest": "http",
+        "rmd": "r",
+        "rpm": "exe",
+        "rs": "rust",
+        "rst": "text",
+        "rtf": "text",
+        "s": "assembly",
+        "sass": "sass",
+        "sbt": "scala",
+        "sc": "scala",
+        "scala": "scala",
+        "scss": "sass",
+        "service": "config",
+        "sh": "bash",
+        "sketch": "sketch",
+        "sln": "csharp",
+        "slnx": "csharp",
+        "snap": "text",
+        "so": "binary",
+        "sol": "solidity",
+        "spec.cjs": "javascript-test",
+        "spec.cts": "typescript-test",
+        "spec.js": "javascript-test",
+        "spec.jsx": "javascript-test",
+        "spec.mjs": "javascript-test",
+        "spec.mts": "typescript-test",
+        "spec.ts": "typescript-test",
+        "spec.tsx": "typescript-test",
+        "sql": "database",
+        "sqlite": "database",
+        "sqlite3": "database",
+        "step": "3d",
+        "stl": "3d",
+        "stories.js": "storybook",
+        "stories.jsx": "storybook",
+        "stories.mdx": "storybook",
+        "stories.ts": "storybook",
+        "stories.tsx": "storybook",
+        "svelte": "svelte",
+        "svg": "svg",
+        "swift": "swift",
+        "tar": "zip",
+        "test.cjs": "javascript-test",
+        "test.cts": "typescript-test",
+        "test.js": "javascript-test",
+        "test.jsx": "javascript-test",
+        "test.mjs": "javascript-test",
+        "test.mts": "typescript-test",
+        "test.ts": "typescript-test",
+        "test.tsx": "typescript-test",
+        "tex": "text",
+        "tf": "terraform",
+        "tfvars": "terraform",
+        "tgz": "zip",
+        "tiff": "image",
+        "toml": "toml",
+        "tres": "godot",
+        "ts": "typescript",
+        "tscn": "godot",
+        "tsv": "csv",
+        "tsx": "typescript-react",
+        "ttf": "font",
+        "txt": "text",
+        "unity": "unity",
+        "unitypackage": "unity",
+        "usdz": "3d",
+        "vala": "vala",
+        "vert": "shader",
+        "vue": "vue",
+        "wasm": "web-assembly",
+        "wat": "web-assembly",
+        "wav": "audio",
+        "webm": "video",
+        "webmanifest": "json",
+        "webp": "image",
+        "wgsl": "shader",
+        "wma": "audio",
+        "wmv": "video",
+        "woff": "font",
+        "woff2": "font",
+        "xd": "adobe-xd",
+        "xhtml": "html",
+        "xls": "ms-excel",
+        "xlsx": "ms-excel",
+        "xml": "xml",
+        "xsd": "xml",
+        "xsl": "xml",
+        "xz": "zip",
+        "yaml": "yaml",
+        "yml": "yaml",
+        "zig": "zig",
+        "zip": "zip",
+        "zon": "zig",
+        "zsh": "bash",
+        "zst": "zip"
+      },
+      "file_icons": {
+        "3d": {
+          "path": "./icons/light/3d.svg"
+        },
+        "adobe-ai": {
+          "path": "./icons/light/adobe-ai.svg"
+        },
+        "adobe-ps": {
+          "path": "./icons/light/adobe-ps.svg"
+        },
+        "adobe-xd": {
+          "path": "./icons/light/adobe-xd.svg"
+        },
+        "agents": {
+          "path": "./icons/light/agents.svg"
+        },
+        "angular": {
+          "path": "./icons/light/angular.svg"
+        },
+        "ansible": {
+          "path": "./icons/light/ansible.svg"
+        },
+        "assembly": {
+          "path": "./icons/light/assembly.svg"
+        },
+        "astro": {
+          "path": "./icons/light/astro.svg"
+        },
+        "audio": {
+          "path": "./icons/light/audio.svg"
+        },
+        "babel": {
+          "path": "./icons/light/babel.svg"
+        },
+        "bash": {
+          "path": "./icons/light/bash.svg"
+        },
+        "binary": {
+          "path": "./icons/light/binary.svg"
+        },
+        "biome": {
+          "path": "./icons/light/biome.svg"
+        },
+        "blender": {
+          "path": "./icons/light/blender.svg"
+        },
+        "bun": {
+          "path": "./icons/light/bun.svg"
+        },
+        "c": {
+          "path": "./icons/light/c.svg"
+        },
+        "c-header": {
+          "path": "./icons/light/c-header.svg"
+        },
+        "cargo": {
+          "path": "./icons/light/cargo.svg"
+        },
+        "cargo-lock": {
+          "path": "./icons/light/cargo-lock.svg"
+        },
+        "certificate": {
+          "path": "./icons/light/certificate.svg"
+        },
+        "changelog": {
+          "path": "./icons/light/changelog.svg"
+        },
+        "circle-ci": {
+          "path": "./icons/light/circle-ci.svg"
+        },
+        "claude": {
+          "path": "./icons/light/claude.svg"
+        },
+        "clojure": {
+          "path": "./icons/light/clojure.svg"
+        },
+        "cloudflare": {
+          "path": "./icons/light/cloudflare.svg"
+        },
+        "cmake": {
+          "path": "./icons/light/cmake.svg"
+        },
+        "codeowners": {
+          "path": "./icons/light/codeowners.svg"
+        },
+        "coffeescript": {
+          "path": "./icons/light/coffeescript.svg"
+        },
+        "config": {
+          "path": "./icons/light/config.svg"
+        },
+        "copilot": {
+          "path": "./icons/light/copilot.svg"
+        },
+        "cpp": {
+          "path": "./icons/light/cpp.svg"
+        },
+        "crystal": {
+          "path": "./icons/light/crystal.svg"
+        },
+        "csharp": {
+          "path": "./icons/light/csharp.svg"
+        },
+        "css": {
+          "path": "./icons/light/css.svg"
+        },
+        "csv": {
+          "path": "./icons/light/csv.svg"
+        },
+        "cuda": {
+          "path": "./icons/light/cuda.svg"
+        },
+        "cursor": {
+          "path": "./icons/light/cursor.svg"
+        },
+        "cypress": {
+          "path": "./icons/light/cypress.svg"
+        },
+        "dart": {
+          "path": "./icons/light/dart.svg"
+        },
+        "database": {
+          "path": "./icons/light/database.svg"
+        },
+        "deno": {
+          "path": "./icons/light/deno.svg"
+        },
+        "dependabot": {
+          "path": "./icons/light/dependabot.svg"
+        },
+        "django": {
+          "path": "./icons/light/django.svg"
+        },
+        "docker": {
+          "path": "./icons/light/docker.svg"
+        },
+        "docker-compose": {
+          "path": "./icons/light/docker-compose.svg"
+        },
+        "drizzle-orm": {
+          "path": "./icons/light/drizzle-orm.svg"
+        },
+        "elixir": {
+          "path": "./icons/light/elixir.svg"
+        },
+        "elm": {
+          "path": "./icons/light/elm.svg"
+        },
+        "env": {
+          "path": "./icons/light/env.svg"
+        },
+        "erlang": {
+          "path": "./icons/light/erlang.svg"
+        },
+        "esbuild": {
+          "path": "./icons/light/esbuild.svg"
+        },
+        "eslint": {
+          "path": "./icons/light/eslint.svg"
+        },
+        "exe": {
+          "path": "./icons/light/exe.svg"
+        },
+        "figma": {
+          "path": "./icons/light/figma.svg"
+        },
+        "file": {
+          "path": "./icons/light/file.svg"
+        },
+        "firebase": {
+          "path": "./icons/light/firebase.svg"
+        },
+        "flutter": {
+          "path": "./icons/light/flutter.svg"
+        },
+        "font": {
+          "path": "./icons/light/font.svg"
+        },
+        "fortran": {
+          "path": "./icons/light/fortran.svg"
+        },
+        "fsharp": {
+          "path": "./icons/light/fsharp.svg"
+        },
+        "gatsby": {
+          "path": "./icons/light/gatsby.svg"
+        },
+        "gemini": {
+          "path": "./icons/light/gemini.svg"
+        },
+        "git": {
+          "path": "./icons/light/git.svg"
+        },
+        "gitlab": {
+          "path": "./icons/light/gitlab.svg"
+        },
+        "gleam": {
+          "path": "./icons/light/gleam.svg"
+        },
+        "go": {
+          "path": "./icons/light/go.svg"
+        },
+        "godot": {
+          "path": "./icons/light/godot.svg"
+        },
+        "gradle": {
+          "path": "./icons/light/gradle.svg"
+        },
+        "graphql": {
+          "path": "./icons/light/graphql.svg"
+        },
+        "groovy": {
+          "path": "./icons/light/groovy.svg"
+        },
+        "haskell": {
+          "path": "./icons/light/haskell.svg"
+        },
+        "helm": {
+          "path": "./icons/light/helm.svg"
+        },
+        "html": {
+          "path": "./icons/light/html.svg"
+        },
+        "http": {
+          "path": "./icons/light/http.svg"
+        },
+        "husky": {
+          "path": "./icons/light/husky.svg"
+        },
+        "image": {
+          "path": "./icons/light/image.svg"
+        },
+        "java": {
+          "path": "./icons/light/java.svg"
+        },
+        "javascript": {
+          "path": "./icons/light/javascript.svg"
+        },
+        "javascript-config": {
+          "path": "./icons/light/javascript-config.svg"
+        },
+        "javascript-react": {
+          "path": "./icons/light/javascript-react.svg"
+        },
+        "javascript-test": {
+          "path": "./icons/light/javascript-test.svg"
+        },
+        "jenkins": {
+          "path": "./icons/light/jenkins.svg"
+        },
+        "jest": {
+          "path": "./icons/light/jest.svg"
+        },
+        "json": {
+          "path": "./icons/light/json.svg"
+        },
+        "julia": {
+          "path": "./icons/light/julia.svg"
+        },
+        "jupyter": {
+          "path": "./icons/light/jupyter.svg"
+        },
+        "just": {
+          "path": "./icons/light/just.svg"
+        },
+        "key": {
+          "path": "./icons/light/key.svg"
+        },
+        "kotlin": {
+          "path": "./icons/light/kotlin.svg"
+        },
+        "kubernetes": {
+          "path": "./icons/light/kubernetes.svg"
+        },
+        "laravel": {
+          "path": "./icons/light/laravel.svg"
+        },
+        "less": {
+          "path": "./icons/light/less.svg"
+        },
+        "license": {
+          "path": "./icons/light/license.svg"
+        },
+        "lock": {
+          "path": "./icons/light/lock.svg"
+        },
+        "log": {
+          "path": "./icons/light/log.svg"
+        },
+        "lua": {
+          "path": "./icons/light/lua.svg"
+        },
+        "makefile": {
+          "path": "./icons/light/makefile.svg"
+        },
+        "markdown": {
+          "path": "./icons/light/markdown.svg"
+        },
+        "mcp": {
+          "path": "./icons/light/mcp.svg"
+        },
+        "ms-excel": {
+          "path": "./icons/light/ms-excel.svg"
+        },
+        "ms-powerpoint": {
+          "path": "./icons/light/ms-powerpoint.svg"
+        },
+        "ms-word": {
+          "path": "./icons/light/ms-word.svg"
+        },
+        "nest": {
+          "path": "./icons/light/nest.svg"
+        },
+        "netlify": {
+          "path": "./icons/light/netlify.svg"
+        },
+        "next": {
+          "path": "./icons/light/next.svg"
+        },
+        "nginx": {
+          "path": "./icons/light/nginx.svg"
+        },
+        "nim": {
+          "path": "./icons/light/nim.svg"
+        },
+        "nix": {
+          "path": "./icons/light/nix.svg"
+        },
+        "npm": {
+          "path": "./icons/light/npm.svg"
+        },
+        "npm-lock": {
+          "path": "./icons/light/npm-lock.svg"
+        },
+        "nuxt": {
+          "path": "./icons/light/nuxt.svg"
+        },
+        "nx": {
+          "path": "./icons/light/nx.svg"
+        },
+        "objective-c": {
+          "path": "./icons/light/objective-c.svg"
+        },
+        "ocaml": {
+          "path": "./icons/light/ocaml.svg"
+        },
+        "odin": {
+          "path": "./icons/light/odin.svg"
+        },
+        "oxc": {
+          "path": "./icons/light/oxc.svg"
+        },
+        "package-json": {
+          "path": "./icons/light/package-json.svg"
+        },
+        "pdf": {
+          "path": "./icons/light/pdf.svg"
+        },
+        "perl": {
+          "path": "./icons/light/perl.svg"
+        },
+        "php": {
+          "path": "./icons/light/php.svg"
+        },
+        "playwright": {
+          "path": "./icons/light/playwright.svg"
+        },
+        "pnpm": {
+          "path": "./icons/light/pnpm.svg"
+        },
+        "pnpm-lock": {
+          "path": "./icons/light/pnpm-lock.svg"
+        },
+        "powershell": {
+          "path": "./icons/light/powershell.svg"
+        },
+        "prettier": {
+          "path": "./icons/light/prettier.svg"
+        },
+        "prisma": {
+          "path": "./icons/light/prisma.svg"
+        },
+        "properties": {
+          "path": "./icons/light/properties.svg"
+        },
+        "proto": {
+          "path": "./icons/light/proto.svg"
+        },
+        "python": {
+          "path": "./icons/light/python.svg"
+        },
+        "r": {
+          "path": "./icons/light/r.svg"
+        },
+        "readme": {
+          "path": "./icons/light/readme.svg"
+        },
+        "remix": {
+          "path": "./icons/light/remix.svg"
+        },
+        "renovate": {
+          "path": "./icons/light/renovate.svg"
+        },
+        "rolldown": {
+          "path": "./icons/light/rolldown.svg"
+        },
+        "rollup": {
+          "path": "./icons/light/rollup.svg"
+        },
+        "ruby": {
+          "path": "./icons/light/ruby.svg"
+        },
+        "rust": {
+          "path": "./icons/light/rust.svg"
+        },
+        "sass": {
+          "path": "./icons/light/sass.svg"
+        },
+        "scala": {
+          "path": "./icons/light/scala.svg"
+        },
+        "shader": {
+          "path": "./icons/light/shader.svg"
+        },
+        "sketch": {
+          "path": "./icons/light/sketch.svg"
+        },
+        "solidity": {
+          "path": "./icons/light/solidity.svg"
+        },
+        "storybook": {
+          "path": "./icons/light/storybook.svg"
+        },
+        "supabase": {
+          "path": "./icons/light/supabase.svg"
+        },
+        "svelte": {
+          "path": "./icons/light/svelte.svg"
+        },
+        "svg": {
+          "path": "./icons/light/svg.svg"
+        },
+        "swift": {
+          "path": "./icons/light/swift.svg"
+        },
+        "tailwind": {
+          "path": "./icons/light/tailwind.svg"
+        },
+        "tauri": {
+          "path": "./icons/light/tauri.svg"
+        },
+        "terraform": {
+          "path": "./icons/light/terraform.svg"
+        },
+        "text": {
+          "path": "./icons/light/text.svg"
+        },
+        "todo": {
+          "path": "./icons/light/todo.svg"
+        },
+        "toml": {
+          "path": "./icons/light/toml.svg"
+        },
+        "turbo": {
+          "path": "./icons/light/turbo.svg"
+        },
+        "typescript": {
+          "path": "./icons/light/typescript.svg"
+        },
+        "typescript-config": {
+          "path": "./icons/light/typescript-config.svg"
+        },
+        "typescript-def": {
+          "path": "./icons/light/typescript-def.svg"
+        },
+        "typescript-react": {
+          "path": "./icons/light/typescript-react.svg"
+        },
+        "typescript-test": {
+          "path": "./icons/light/typescript-test.svg"
+        },
+        "unity": {
+          "path": "./icons/light/unity.svg"
+        },
+        "vala": {
+          "path": "./icons/light/vala.svg"
+        },
+        "vercel": {
+          "path": "./icons/light/vercel.svg"
+        },
+        "video": {
+          "path": "./icons/light/video.svg"
+        },
+        "vite": {
+          "path": "./icons/light/vite.svg"
+        },
+        "vitest": {
+          "path": "./icons/light/vitest.svg"
+        },
+        "vue": {
+          "path": "./icons/light/vue.svg"
+        },
+        "web-assembly": {
+          "path": "./icons/light/web-assembly.svg"
+        },
+        "webpack": {
+          "path": "./icons/light/webpack.svg"
+        },
+        "workflow": {
+          "path": "./icons/light/workflow.svg"
+        },
+        "xml": {
+          "path": "./icons/light/xml.svg"
+        },
+        "yaml": {
+          "path": "./icons/light/yaml.svg"
+        },
+        "yarn": {
+          "path": "./icons/light/yarn.svg"
+        },
+        "yarn-lock": {
+          "path": "./icons/light/yarn-lock.svg"
+        },
+        "zig": {
+          "path": "./icons/light/zig.svg"
+        },
+        "zip": {
+          "path": "./icons/light/zip.svg"
+        },
+        "default": {
+          "path": "./icons/light/file.svg"
+        }
+      }
+    }
+  ]
+}

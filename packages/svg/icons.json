@@ -1,0 +1,1195 @@
+{
+  "file": [],
+  "typescript": [
+    "*.ts",
+    "*.mts",
+    "*.cts"
+  ],
+  "typescript-react": [
+    "*.tsx",
+    "*.mtsx",
+    "*.ctsx"
+  ],
+  "typescript-def": [
+    "*.d.ts",
+    "*.d.mts",
+    "*.d.cts"
+  ],
+  "typescript-test": [
+    "*.test.ts",
+    "*.test.tsx",
+    "*.test.mts",
+    "*.test.cts",
+    "*.spec.ts",
+    "*.spec.tsx",
+    "*.spec.mts",
+    "*.spec.cts"
+  ],
+  "typescript-config": [
+    "tsconfig.json",
+    "tsconfig.app.json",
+    "tsconfig.base.json",
+    "tsconfig.build.json",
+    "tsconfig.eslint.json",
+    "tsconfig.lib.json",
+    "tsconfig.node.json",
+    "tsconfig.spec.json",
+    "tsconfig.test.json",
+    "tsconfig.web.json",
+    "tsconfig.worker.json",
+    "tsconfig.*.json",
+    "*.config.ts",
+    "*.config.mts",
+    "*.config.cts"
+  ],
+  "javascript": [
+    "*.js",
+    "*.mjs",
+    "*.cjs"
+  ],
+  "javascript-react": [
+    "*.jsx",
+    "*.mjsx",
+    "*.cjsx"
+  ],
+  "javascript-test": [
+    "*.test.js",
+    "*.test.jsx",
+    "*.test.mjs",
+    "*.test.cjs",
+    "*.spec.js",
+    "*.spec.jsx",
+    "*.spec.mjs",
+    "*.spec.cjs"
+  ],
+  "javascript-config": [
+    "jsconfig.json",
+    "jsconfig.*.json",
+    "*.config.js",
+    "*.config.mjs",
+    "*.config.cjs"
+  ],
+  "html": [
+    "*.html",
+    "*.htm",
+    "*.xhtml",
+    "*.hbs",
+    "*.handlebars"
+  ],
+  "css": [
+    "*.css",
+    "*.pcss",
+    "*.postcss"
+  ],
+  "sass": [
+    "*.scss",
+    "*.sass"
+  ],
+  "less": [
+    "*.less"
+  ],
+  "vue": [
+    "*.vue",
+    "vue.config.js",
+    "vue.config.mjs",
+    "vue.config.cjs",
+    "vue.config.ts",
+    "vue.config.mts",
+    "vue.config.cts"
+  ],
+  "svelte": [
+    "*.svelte",
+    "svelte.config.js",
+    "svelte.config.mjs",
+    "svelte.config.cjs",
+    "svelte.config.ts",
+    "svelte.config.mts",
+    "svelte.config.cts"
+  ],
+  "astro": [
+    "*.astro",
+    "astro.config.js",
+    "astro.config.mjs",
+    "astro.config.cjs",
+    "astro.config.ts",
+    "astro.config.mts",
+    "astro.config.cts"
+  ],
+  "python": [
+    "*.py",
+    "*.pyi",
+    "*.pyw",
+    "Pipfile",
+    "pyproject.toml",
+    "requirements.txt"
+  ],
+  "jupyter": [
+    "*.ipynb"
+  ],
+  "rust": [
+    "*.rs",
+    "rust-toolchain",
+    "rust-toolchain.toml",
+    "rustfmt.toml",
+    "clippy.toml",
+    ".rustfmt.toml",
+    ".clippy.toml"
+  ],
+  "go": [
+    "*.go",
+    "go.mod",
+    "go.sum",
+    "go.work",
+    "go.work.sum"
+  ],
+  "java": [
+    "*.java",
+    "*.jar",
+    "*.class"
+  ],
+  "kotlin": [
+    "*.kt",
+    "*.kts"
+  ],
+  "swift": [
+    "*.swift"
+  ],
+  "c": [
+    "*.c"
+  ],
+  "c-header": [
+    "*.h",
+    "*.hpp",
+    "*.hh",
+    "*.hxx"
+  ],
+  "cpp": [
+    "*.cpp",
+    "*.cc",
+    "*.cxx"
+  ],
+  "objective-c": [
+    "*.m",
+    "*.mm"
+  ],
+  "csharp": [
+    "*.cs",
+    "*.csx",
+    "*.csproj",
+    "*.sln",
+    "*.slnx"
+  ],
+  "fsharp": [
+    "*.fs",
+    "*.fsx",
+    "*.fsi",
+    "*.fsproj"
+  ],
+  "php": [
+    "*.php",
+    "composer.json"
+  ],
+  "ruby": [
+    "*.rb",
+    "*.gemspec",
+    "*.erb",
+    "Gemfile",
+    "Gemfile.lock",
+    "Rakefile",
+    "Podfile"
+  ],
+  "dart": [
+    "*.dart"
+  ],
+  "elixir": [
+    "*.ex",
+    "*.exs",
+    "*.eex",
+    "*.heex"
+  ],
+  "erlang": [
+    "*.erl",
+    "*.hrl"
+  ],
+  "gleam": [
+    "*.gleam"
+  ],
+  "elm": [
+    "*.elm"
+  ],
+  "lua": [
+    "*.lua",
+    "*.luau"
+  ],
+  "zig": [
+    "*.zig",
+    "*.zon"
+  ],
+  "haskell": [
+    "*.hs",
+    "*.lhs",
+    "*.cabal"
+  ],
+  "scala": [
+    "*.scala",
+    "*.sc",
+    "*.sbt"
+  ],
+  "r": [
+    "*.r",
+    "*.rmd"
+  ],
+  "solidity": [
+    "*.sol"
+  ],
+  "ocaml": [
+    "*.ml",
+    "*.mli"
+  ],
+  "clojure": [
+    "*.clj",
+    "*.cljs",
+    "*.cljc",
+    "*.edn"
+  ],
+  "julia": [
+    "*.jl"
+  ],
+  "perl": [
+    "*.pl",
+    "*.pm"
+  ],
+  "nim": [
+    "*.nim",
+    "*.nims",
+    "*.nimble"
+  ],
+  "crystal": [
+    "*.cr"
+  ],
+  "groovy": [
+    "*.groovy"
+  ],
+  "fortran": [
+    "*.f90",
+    "*.f95",
+    "*.f03",
+    "*.f08"
+  ],
+  "assembly": [
+    "*.asm",
+    "*.s"
+  ],
+  "coffeescript": [
+    "*.coffee"
+  ],
+  "odin": [
+    "*.odin"
+  ],
+  "vala": [
+    "*.vala"
+  ],
+  "cuda": [
+    "*.cu"
+  ],
+  "shader": [
+    "*.glsl",
+    "*.wgsl",
+    "*.hlsl",
+    "*.vert",
+    "*.frag",
+    "*.metal"
+  ],
+  "web-assembly": [
+    "*.wasm",
+    "*.wat"
+  ],
+  "bash": [
+    "*.sh",
+    "*.bash",
+    "*.zsh",
+    "*.fish",
+    "*.nu",
+    ".bashrc",
+    ".bash_profile",
+    ".bash_aliases",
+    ".profile",
+    ".zshrc",
+    ".zprofile",
+    ".zshenv"
+  ],
+  "powershell": [
+    "*.ps1",
+    "*.psm1",
+    "*.psd1",
+    "*.bat",
+    "*.cmd"
+  ],
+  "json": [
+    "*.json",
+    "*.jsonc",
+    "*.json5",
+    "*.jsonl",
+    "*.ndjson",
+    "*.geojson",
+    "*.webmanifest",
+    "*.map"
+  ],
+  "yaml": [
+    "*.yml",
+    "*.yaml"
+  ],
+  "toml": [
+    "*.toml"
+  ],
+  "xml": [
+    "*.xml",
+    "*.xsd",
+    "*.xsl",
+    "*.plist"
+  ],
+  "csv": [
+    "*.csv",
+    "*.tsv"
+  ],
+  "properties": [
+    "*.properties"
+  ],
+  "config": [
+    "*.ini",
+    "*.cfg",
+    "*.conf",
+    "*.config",
+    "*.service",
+    "*.desktop",
+    ".editorconfig"
+  ],
+  "env": [
+    "*.env",
+    ".env",
+    ".env.local",
+    ".env.example",
+    ".env.sample",
+    ".env.template",
+    ".env.defaults",
+    ".env.dev",
+    ".env.development",
+    ".env.test",
+    ".env.testing",
+    ".env.stage",
+    ".env.staging",
+    ".env.prod",
+    ".env.production",
+    ".env.development.local",
+    ".env.test.local",
+    ".env.production.local",
+    ".env.*",
+    ".env-*"
+  ],
+  "database": [
+    "*.sql",
+    "*.sqlite",
+    "*.sqlite3",
+    "*.db",
+    "*.mdb",
+    "*.accdb"
+  ],
+  "prisma": [
+    "*.prisma"
+  ],
+  "drizzle-orm": [
+    "drizzle.config.js",
+    "drizzle.config.mjs",
+    "drizzle.config.cjs",
+    "drizzle.config.ts",
+    "drizzle.config.mts",
+    "drizzle.config.cts",
+    "drizzle.config.json"
+  ],
+  "graphql": [
+    "*.graphql",
+    "*.gql",
+    "*.graphqls"
+  ],
+  "proto": [
+    "*.proto"
+  ],
+  "http": [
+    "*.http",
+    "*.rest",
+    "*.hurl"
+  ],
+  "lock": [
+    "*.lock"
+  ],
+  "key": [
+    "*.pem",
+    "*.key",
+    "*.pub",
+    "*.p12",
+    "*.jks"
+  ],
+  "certificate": [
+    "*.crt",
+    "*.cer"
+  ],
+  "markdown": [
+    "*.md",
+    "*.mdx",
+    "*.markdown"
+  ],
+  "text": [
+    "*.txt",
+    "*.rst",
+    "*.adoc",
+    "*.org",
+    "*.tex",
+    "*.rtf",
+    "*.snap"
+  ],
+  "log": [
+    "*.log"
+  ],
+  "readme": [
+    "README",
+    "README.md",
+    "README.txt",
+    "README.rst",
+    "README.adoc",
+    "README.markdown"
+  ],
+  "license": [
+    "LICENSE",
+    "LICENCE",
+    "LICENSE.md",
+    "LICENSE.txt",
+    "LICENSE.rst",
+    "LICENSE.adoc",
+    "LICENSE.markdown",
+    "LICENCE.md",
+    "LICENCE.txt",
+    "LICENCE.rst",
+    "LICENCE.adoc",
+    "LICENCE.markdown",
+    "LICENSE-MIT",
+    "LICENSE-APACHE",
+    "LICENSE-BSD",
+    "LICENSE-GPL",
+    "LICENSE-CC0",
+    "LICENSE-ISC",
+    "LICENSE-UNLICENSE",
+    "LICENCE-MIT",
+    "LICENCE-APACHE",
+    "LICENCE-BSD",
+    "LICENCE-GPL",
+    "LICENCE-CC0",
+    "LICENCE-ISC",
+    "LICENCE-UNLICENSE",
+    "LICENSE-*",
+    "LICENCE-*",
+    "LICENSE-*.md",
+    "LICENSE-*.txt",
+    "LICENSE-*.rst",
+    "LICENSE-*.adoc",
+    "LICENSE-*.markdown",
+    "LICENCE-*.md",
+    "LICENCE-*.txt",
+    "LICENCE-*.rst",
+    "LICENCE-*.adoc",
+    "LICENCE-*.markdown",
+    "COPYING"
+  ],
+  "changelog": [
+    "CHANGELOG",
+    "CHANGES",
+    "HISTORY",
+    "CHANGELOG.md",
+    "CHANGELOG.txt",
+    "CHANGELOG.rst",
+    "CHANGELOG.adoc",
+    "CHANGELOG.markdown",
+    "CHANGES.md",
+    "CHANGES.txt",
+    "CHANGES.rst",
+    "CHANGES.adoc",
+    "CHANGES.markdown",
+    "HISTORY.md",
+    "HISTORY.txt",
+    "HISTORY.rst",
+    "HISTORY.adoc",
+    "HISTORY.markdown"
+  ],
+  "todo": [
+    "TODO",
+    "TODO.md",
+    "TODO.txt",
+    "TODO.rst",
+    "TODO.adoc",
+    "TODO.markdown"
+  ],
+  "codeowners": [
+    "CODEOWNERS"
+  ],
+  "pdf": [
+    "*.pdf"
+  ],
+  "ms-word": [
+    "*.doc",
+    "*.docx",
+    "*.odt"
+  ],
+  "ms-powerpoint": [
+    "*.ppt",
+    "*.pptx",
+    "*.odp"
+  ],
+  "ms-excel": [
+    "*.xls",
+    "*.xlsx",
+    "*.ods"
+  ],
+  "image": [
+    "*.png",
+    "*.jpg",
+    "*.jpeg",
+    "*.gif",
+    "*.webp",
+    "*.avif",
+    "*.ico",
+    "*.bmp",
+    "*.tiff",
+    "*.heic",
+    "*.heif",
+    "*.jxl",
+    "*.jp2",
+    "*.qoi"
+  ],
+  "svg": [
+    "*.svg"
+  ],
+  "video": [
+    "*.mp4",
+    "*.m4v",
+    "*.webm",
+    "*.mov",
+    "*.mkv",
+    "*.avi",
+    "*.wmv"
+  ],
+  "audio": [
+    "*.mp3",
+    "*.wav",
+    "*.ogg",
+    "*.flac",
+    "*.m4a",
+    "*.aac",
+    "*.opus",
+    "*.wma"
+  ],
+  "font": [
+    "*.ttf",
+    "*.otf",
+    "*.woff",
+    "*.woff2"
+  ],
+  "figma": [
+    "*.fig"
+  ],
+  "adobe-ps": [
+    "*.psd"
+  ],
+  "adobe-ai": [
+    "*.ai"
+  ],
+  "adobe-xd": [
+    "*.xd"
+  ],
+  "sketch": [
+    "*.sketch"
+  ],
+  "blender": [
+    "*.blend"
+  ],
+  "3d": [
+    "*.obj",
+    "*.fbx",
+    "*.glb",
+    "*.gltf",
+    "*.stl",
+    "*.3mf",
+    "*.step",
+    "*.usdz"
+  ],
+  "godot": [
+    "*.gd",
+    "*.tscn",
+    "*.tres",
+    "*.godot"
+  ],
+  "unity": [
+    "*.unity",
+    "*.prefab",
+    "*.unitypackage"
+  ],
+  "zip": [
+    "*.zip",
+    "*.tar",
+    "*.gz",
+    "*.tgz",
+    "*.xz",
+    "*.zst",
+    "*.bz2",
+    "*.7z",
+    "*.rar"
+  ],
+  "exe": [
+    "*.exe",
+    "*.msi",
+    "*.app",
+    "*.dmg",
+    "*.deb",
+    "*.rpm",
+    "*.apk",
+    "*.appimage"
+  ],
+  "binary": [
+    "*.bin",
+    "*.dat",
+    "*.dll",
+    "*.so",
+    "*.dylib",
+    "*.o",
+    "*.a"
+  ],
+  "package-json": [
+    "package.json",
+    ".nvmrc",
+    ".node-version"
+  ],
+  "npm": [
+    ".npmrc",
+    ".npmignore"
+  ],
+  "npm-lock": [
+    "package-lock.json",
+    "npm-shrinkwrap.json"
+  ],
+  "pnpm": [
+    "pnpm-workspace.yaml",
+    ".pnpmfile.cjs"
+  ],
+  "pnpm-lock": [
+    "pnpm-lock.yaml"
+  ],
+  "yarn": [
+    ".yarnrc",
+    ".yarnrc.yml"
+  ],
+  "yarn-lock": [
+    "yarn.lock"
+  ],
+  "bun": [
+    "bun.lock",
+    "bun.lockb",
+    "bunfig.toml"
+  ],
+  "deno": [
+    "deno.json",
+    "deno.jsonc",
+    "deno.lock"
+  ],
+  "cargo": [
+    "Cargo.toml"
+  ],
+  "cargo-lock": [
+    "Cargo.lock"
+  ],
+  "makefile": [
+    "*.mk",
+    "Makefile",
+    "GNUmakefile"
+  ],
+  "just": [
+    "*.just",
+    "justfile",
+    ".justfile"
+  ],
+  "cmake": [
+    "*.cmake",
+    "CMakeLists.txt"
+  ],
+  "gradle": [
+    "*.gradle",
+    "*.gradle.kts",
+    "gradlew",
+    "gradlew.bat",
+    "gradle.properties"
+  ],
+  "nix": [
+    "*.nix"
+  ],
+  "vite": [
+    "vite.config.js",
+    "vite.config.mjs",
+    "vite.config.cjs",
+    "vite.config.ts",
+    "vite.config.mts",
+    "vite.config.cts"
+  ],
+  "vitest": [
+    "vitest.config.js",
+    "vitest.config.mjs",
+    "vitest.config.cjs",
+    "vitest.config.ts",
+    "vitest.config.mts",
+    "vitest.config.cts",
+    "vitest.workspace.js",
+    "vitest.workspace.mjs",
+    "vitest.workspace.cjs",
+    "vitest.workspace.ts",
+    "vitest.workspace.mts",
+    "vitest.workspace.cts",
+    "vitest.workspace.json"
+  ],
+  "rolldown": [
+    "rolldown.config.js",
+    "rolldown.config.mjs",
+    "rolldown.config.cjs",
+    "rolldown.config.ts",
+    "rolldown.config.mts",
+    "rolldown.config.cts",
+    "rolldown.config.json",
+    "tsdown.config.js",
+    "tsdown.config.mjs",
+    "tsdown.config.cjs",
+    "tsdown.config.ts",
+    "tsdown.config.mts",
+    "tsdown.config.cts",
+    "tsdown.config.json"
+  ],
+  "rollup": [
+    "rollup.config.js",
+    "rollup.config.mjs",
+    "rollup.config.cjs",
+    "rollup.config.ts",
+    "rollup.config.mts",
+    "rollup.config.cts"
+  ],
+  "webpack": [
+    "webpack.config.js",
+    "webpack.config.mjs",
+    "webpack.config.cjs",
+    "webpack.config.ts",
+    "webpack.config.mts",
+    "webpack.config.cts",
+    "webpack.config.*.js",
+    "webpack.config.*.mjs",
+    "webpack.config.*.cjs",
+    "webpack.config.*.ts",
+    "webpack.config.*.mts",
+    "webpack.config.*.cts"
+  ],
+  "esbuild": [
+    "esbuild.config.js",
+    "esbuild.config.mjs",
+    "esbuild.config.cjs",
+    "esbuild.config.ts",
+    "esbuild.config.mts",
+    "esbuild.config.cts"
+  ],
+  "babel": [
+    "babel.config.js",
+    "babel.config.mjs",
+    "babel.config.cjs",
+    "babel.config.ts",
+    "babel.config.mts",
+    "babel.config.cts",
+    "babel.config.json",
+    ".babelrc",
+    ".babelrc.json",
+    ".babelrc.js",
+    ".babelrc.cjs",
+    ".babelrc.mjs"
+  ],
+  "turbo": [
+    "turbo.json",
+    "turbo.jsonc"
+  ],
+  "nx": [
+    "nx.json",
+    ".nxignore"
+  ],
+  "biome": [
+    "biome.json",
+    "biome.jsonc"
+  ],
+  "oxc": [
+    "oxlint.config.js",
+    "oxlint.config.mjs",
+    "oxlint.config.cjs",
+    "oxlint.config.ts",
+    "oxlint.config.mts",
+    "oxlint.config.cts",
+    "oxfmt.config.js",
+    "oxfmt.config.mjs",
+    "oxfmt.config.cjs",
+    "oxfmt.config.ts",
+    "oxfmt.config.mts",
+    "oxfmt.config.cts",
+    ".oxlintrc",
+    ".oxfmtrc",
+    ".oxlintrc.json",
+    ".oxlintrc.jsonc",
+    ".oxfmtrc.json",
+    ".oxfmtrc.jsonc"
+  ],
+  "eslint": [
+    "eslint.config.js",
+    "eslint.config.mjs",
+    "eslint.config.cjs",
+    "eslint.config.ts",
+    "eslint.config.mts",
+    "eslint.config.cts",
+    ".eslintrc",
+    ".eslintrc.json",
+    ".eslintrc.json5",
+    ".eslintrc.jsonc",
+    ".eslintrc.yml",
+    ".eslintrc.yaml",
+    ".eslintrc.toml",
+    ".eslintrc.js",
+    ".eslintrc.mjs",
+    ".eslintrc.cjs",
+    ".eslintrc.ts",
+    ".eslintrc.mts",
+    ".eslintrc.cts",
+    ".eslintignore"
+  ],
+  "prettier": [
+    "prettier.config.js",
+    "prettier.config.mjs",
+    "prettier.config.cjs",
+    "prettier.config.ts",
+    "prettier.config.mts",
+    "prettier.config.cts",
+    ".prettierrc",
+    ".prettierrc.json",
+    ".prettierrc.json5",
+    ".prettierrc.jsonc",
+    ".prettierrc.yml",
+    ".prettierrc.yaml",
+    ".prettierrc.toml",
+    ".prettierrc.js",
+    ".prettierrc.mjs",
+    ".prettierrc.cjs",
+    ".prettierrc.ts",
+    ".prettierrc.mts",
+    ".prettierrc.cts",
+    ".prettierignore"
+  ],
+  "jest": [
+    "jest.config.js",
+    "jest.config.mjs",
+    "jest.config.cjs",
+    "jest.config.ts",
+    "jest.config.mts",
+    "jest.config.cts",
+    "jest.config.json",
+    "jest.setup.js",
+    "jest.setup.mjs",
+    "jest.setup.cjs",
+    "jest.setup.ts",
+    "jest.setup.mts",
+    "jest.setup.cts"
+  ],
+  "playwright": [
+    "playwright.config.js",
+    "playwright.config.mjs",
+    "playwright.config.cjs",
+    "playwright.config.ts",
+    "playwright.config.mts",
+    "playwright.config.cts"
+  ],
+  "cypress": [
+    "cypress.config.js",
+    "cypress.config.mjs",
+    "cypress.config.cjs",
+    "cypress.config.ts",
+    "cypress.config.mts",
+    "cypress.config.cts",
+    "cypress.json",
+    "*.cy.ts",
+    "*.cy.tsx",
+    "*.cy.js",
+    "*.cy.jsx"
+  ],
+  "storybook": [
+    "*.stories.ts",
+    "*.stories.tsx",
+    "*.stories.js",
+    "*.stories.jsx",
+    "*.stories.mdx",
+    ".storybook/*.js",
+    ".storybook/*.mjs",
+    ".storybook/*.cjs",
+    ".storybook/*.ts",
+    ".storybook/*.mts",
+    ".storybook/*.cts",
+    ".storybook/*.tsx",
+    ".storybook/*.jsx",
+    ".storybook/*.mdx",
+    ".storybook/*.html",
+    ".storybook/*.css",
+    ".storybook/*.json",
+    ".storybook/**"
+  ],
+  "husky": [
+    ".husky/pre-commit",
+    ".husky/commit-msg",
+    ".husky/pre-push",
+    ".husky/prepare-commit-msg",
+    ".husky/post-merge",
+    ".husky/post-checkout",
+    ".husky/post-commit",
+    ".husky/pre-rebase",
+    ".husky/**"
+  ],
+  "renovate": [
+    "renovate.json",
+    "renovate.json5",
+    ".renovaterc",
+    ".renovaterc.json"
+  ],
+  "dependabot": [
+    "dependabot.yml",
+    "dependabot.yaml"
+  ],
+  "next": [
+    "next.config.js",
+    "next.config.mjs",
+    "next.config.cjs",
+    "next.config.ts",
+    "next.config.mts",
+    "next.config.cts",
+    "next-env.d.ts"
+  ],
+  "nuxt": [
+    "nuxt.config.js",
+    "nuxt.config.mjs",
+    "nuxt.config.cjs",
+    "nuxt.config.ts",
+    "nuxt.config.mts",
+    "nuxt.config.cts",
+    ".nuxtrc",
+    ".nuxtignore"
+  ],
+  "remix": [
+    "remix.config.js",
+    "remix.config.mjs",
+    "remix.config.cjs",
+    "remix.config.ts",
+    "remix.config.mts",
+    "remix.config.cts"
+  ],
+  "gatsby": [
+    "gatsby-config.js",
+    "gatsby-config.mjs",
+    "gatsby-config.cjs",
+    "gatsby-config.ts",
+    "gatsby-config.mts",
+    "gatsby-config.cts",
+    "gatsby-config.tsx",
+    "gatsby-config.jsx",
+    "gatsby-node.js",
+    "gatsby-node.mjs",
+    "gatsby-node.cjs",
+    "gatsby-node.ts",
+    "gatsby-node.mts",
+    "gatsby-node.cts",
+    "gatsby-node.tsx",
+    "gatsby-node.jsx",
+    "gatsby-browser.js",
+    "gatsby-browser.mjs",
+    "gatsby-browser.cjs",
+    "gatsby-browser.ts",
+    "gatsby-browser.mts",
+    "gatsby-browser.cts",
+    "gatsby-browser.tsx",
+    "gatsby-browser.jsx",
+    "gatsby-ssr.js",
+    "gatsby-ssr.mjs",
+    "gatsby-ssr.cjs",
+    "gatsby-ssr.ts",
+    "gatsby-ssr.mts",
+    "gatsby-ssr.cts",
+    "gatsby-ssr.tsx",
+    "gatsby-ssr.jsx"
+  ],
+  "angular": [
+    "angular.json"
+  ],
+  "nest": [
+    "nest-cli.json"
+  ],
+  "tailwind": [
+    "tailwind.config.js",
+    "tailwind.config.mjs",
+    "tailwind.config.cjs",
+    "tailwind.config.ts",
+    "tailwind.config.mts",
+    "tailwind.config.cts"
+  ],
+  "tauri": [
+    "tauri.conf.json",
+    "tauri.conf.json5",
+    "tauri.windows.conf.json",
+    "tauri.macos.conf.json",
+    "tauri.linux.conf.json",
+    "tauri.android.conf.json",
+    "tauri.ios.conf.json",
+    "tauri.conf.*.json"
+  ],
+  "flutter": [
+    "pubspec.yaml",
+    "pubspec.lock"
+  ],
+  "laravel": [
+    "*.blade.php",
+    "artisan"
+  ],
+  "django": [
+    "manage.py"
+  ],
+  "git": [
+    "*.patch",
+    "*.diff",
+    ".git",
+    ".gitignore",
+    ".gitattributes",
+    ".gitmodules",
+    ".gitkeep",
+    ".gitconfig",
+    ".git-blame-ignore-revs",
+    ".git-*"
+  ],
+  "gitlab": [
+    ".gitlab-ci.yml",
+    ".gitlab-ci.yaml",
+    ".gitlab-ci.*.yml",
+    ".gitlab-ci.*.yaml"
+  ],
+  "workflow": [
+    ".github/workflows/*.yml",
+    ".github/workflows/*.yaml"
+  ],
+  "circle-ci": [
+    ".circleci/*.yml",
+    ".circleci/*.yaml",
+    ".circleci/**"
+  ],
+  "jenkins": [
+    "Jenkinsfile"
+  ],
+  "docker": [
+    "*.dockerfile",
+    "Dockerfile",
+    "Containerfile",
+    "Dockerfile.*",
+    ".dockerignore"
+  ],
+  "docker-compose": [
+    "docker-compose.yml",
+    "docker-compose.yaml",
+    "compose.yml",
+    "compose.yaml"
+  ],
+  "kubernetes": [
+    "kustomization.yml",
+    "kustomization.yaml",
+    "skaffold.yaml",
+    "k8s/**/*.yml",
+    "k8s/**/*.yaml",
+    "kubernetes/**/*.yml",
+    "kubernetes/**/*.yaml"
+  ],
+  "helm": [
+    "Chart.yaml",
+    "Chart.lock",
+    "helmfile.yaml",
+    ".helmignore"
+  ],
+  "terraform": [
+    "*.tf",
+    "*.tfvars",
+    "*.hcl"
+  ],
+  "ansible": [
+    "ansible.cfg",
+    "playbook.yml",
+    "playbook.yaml"
+  ],
+  "nginx": [
+    "nginx.conf"
+  ],
+  "cloudflare": [
+    "wrangler.toml",
+    "wrangler.json",
+    "wrangler.jsonc"
+  ],
+  "vercel": [
+    "vercel.json",
+    ".vercelignore"
+  ],
+  "netlify": [
+    "netlify.toml"
+  ],
+  "firebase": [
+    "firebase.json",
+    ".firebaserc",
+    "firestore.rules"
+  ],
+  "supabase": [
+    "supabase/config.toml"
+  ],
+  "claude": [
+    "CLAUDE.md",
+    "CLAUDE.local.md",
+    ".claude/**/*.md",
+    ".claude/**/*.json",
+    ".claude/**/*.toml"
+  ],
+  "agents": [
+    "AGENTS.md",
+    "AGENT.md",
+    "SKILL.md",
+    "llms.txt",
+    ".agents/**/*.md",
+    ".agents/**/*.json",
+    ".agents/**/*.toml",
+    ".codex/**/*.md",
+    ".codex/**/*.json",
+    ".codex/**/*.toml"
+  ],
+  "gemini": [
+    "GEMINI.md",
+    ".gemini/**/*.md",
+    ".gemini/**/*.json",
+    ".gemini/**/*.toml"
+  ],
+  "copilot": [
+    "copilot-instructions.md"
+  ],
+  "cursor": [
+    "*.mdc",
+    ".cursorrules",
+    ".cursorignore",
+    ".cursor/**/*.md",
+    ".cursor/**/*.json",
+    ".cursor/**/*.toml"
+  ],
+  "mcp": [
+    ".mcp.json",
+    "mcp.json",
+    "mcp_config.json"
+  ]
+}

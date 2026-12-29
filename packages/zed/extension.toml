@@ -1,0 +1,7 @@
+id = "hamu-icons"
+name = "Hamu Icons"
+version = "0.1.0"
+schema_version = 1
+authors = ["nyawave"]
+description = "178 little pictures for your file tree, for dark and light themes"
+repository = "https://github.com/nyawave/hamu-icons"
